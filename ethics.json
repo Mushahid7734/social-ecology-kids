@@ -1,0 +1,182 @@
+{
+ "id": "ethics",
+ "title": "Ethics & Etiquettes",
+ "subtitle": "How we treat each other and the Earth with kindness and care.",
+ "color": "#FCE4EC",
+ "items": [
+  {
+   "id": "saying-thank-you-with-your-whole-heart",
+   "title": "Saying Thank You with Your Whole Heart",
+   "age": "6-8",
+   "type": "lesson",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Thank you is a small phrase with a big heart. It means, I noticed what you did, and it mattered to me."
+    },
+    {
+     "t": "p",
+     "html": "A quick thank you is nice. A whole-hearted thank you is better. Say what you are thankful for. \"Thank you for sharing your umbrella with me when it rained.\" That tells the person you really saw their kindness."
+    },
+    {
+     "t": "p",
+     "html": "Here is an example. Your friend saves you the last biscuit. You could say \"thanks\" and run off. Or you could stop, look at them, and say, \"Thank you for saving me the last biscuit. That was kind.\" Which one would make your friend feel happier?"
+    },
+    {
+     "t": "p",
+     "html": "When we say thank you with our whole heart, we give something back. The person who helped us feels seen. And we feel glad too, because noticing good things makes our own hearts lighter."
+    },
+    {
+     "t": "try",
+     "text": "Today, say one thank you with your whole heart. Say what you are thankful for, not just the word. Watch the other person's face when you do."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Saying Thank You with Your Whole Heart\"><defs><clipPath id=\"cv-saying-thank-you-with-your-whole-heart\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-saying-thank-you-with-your-whole-heart\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-saying-thank-you-with-your-whole-heart)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FCE4EC\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#D81B60\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#FCE4EC\"/><g clip-path=\"url(#sc-saying-thank-you-with-your-whole-heart)\"><path d=\"M150 143 C104 110 116 76 137 89 C146 95 150 101 150 101 C150 101 154 95 163 89 C184 76 196 110 150 143 Z\" fill=\"#EC407A\"/><path d=\"M104 196 Q150 230 196 196 L196 210 Q150 240 104 210 Z\" fill=\"#FFD9B3\"/><ellipse cx=\"112\" cy=\"194\" rx=\"11\" ry=\"7\" fill=\"#FFD9B3\" transform=\"rotate(-25 112 194)\"/><ellipse cx=\"188\" cy=\"194\" rx=\"11\" ry=\"7\" fill=\"#FFD9B3\" transform=\"rotate(25 188 194)\"/><line x1=\"58\" y1=\"209\" x2=\"58\" y2=\"223\" stroke=\"#43A047\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M58 243 q-16 -4 -20 10 q14 8 20 -10 Z\" fill=\"#43A047\"/><circle cx=\"58\" cy=\"191\" r=\"6\" fill=\"#F48FB1\"/><circle cx=\"67\" cy=\"197\" r=\"6\" fill=\"#F48FB1\"/><circle cx=\"63\" cy=\"207\" r=\"6\" fill=\"#F48FB1\"/><circle cx=\"53\" cy=\"207\" r=\"6\" fill=\"#F48FB1\"/><circle cx=\"49\" cy=\"197\" r=\"6\" fill=\"#F48FB1\"/><circle cx=\"58\" cy=\"200\" r=\"5\" fill=\"#FFD54F\"/><line x1=\"242\" y1=\"211\" x2=\"242\" y2=\"223\" stroke=\"#43A047\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M242 245 q-16 -4 -20 10 q14 8 20 -10 Z\" fill=\"#43A047\"/><circle cx=\"242\" cy=\"193\" r=\"6\" fill=\"#FFFFFF\"/><circle cx=\"251\" cy=\"199\" r=\"6\" fill=\"#FFFFFF\"/><circle cx=\"247\" cy=\"209\" r=\"6\" fill=\"#FFFFFF\"/><circle cx=\"237\" cy=\"209\" r=\"6\" fill=\"#FFFFFF\"/><circle cx=\"233\" cy=\"199\" r=\"6\" fill=\"#FFFFFF\"/><circle cx=\"242\" cy=\"202\" r=\"5\" fill=\"#FFD54F\"/><path d=\"M88 63 Q91 67 95 70 Q91 73 88 77 Q85 73 81 70 Q85 67 88 63 Z\" fill=\"#F9A825\"/><path d=\"M214 58 Q217 61 220 64 Q217 67 214 70 Q211 67 208 64 Q211 61 214 58 Z\" fill=\"#F9A825\"/></g></g><text x=\"157\" y=\"270\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#2d3436\">Saying Thank You</text><text x=\"157\" y=\"296\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#2d3436\">with Your</text><text x=\"157\" y=\"322\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#2d3436\">Whole Heart</text><line x1=\"128\" y1=\"339\" x2=\"144\" y2=\"339\" stroke=\"#AD1457\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"339\" r=\"3.5\" fill=\"#AD1457\"/><line x1=\"170\" y1=\"339\" x2=\"186\" y2=\"339\" stroke=\"#AD1457\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"79\" y=\"372\" width=\"67\" height=\"26\" rx=\"13\" fill=\"#AD1457\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">LESSON</text><rect x=\"154\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#AD1457\" stroke-width=\"1.5\"/><text x=\"195\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#AD1457\">AGES 6-8</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "taking-turns-listening",
+   "title": "Taking Turns & Listening",
+   "age": "6-8",
+   "type": "lesson",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Taking turns is not just about games. It is about giving everyone a fair go. And listening is the quiet half of taking turns."
+    },
+    {
+     "t": "p",
+     "html": "When someone is talking, your job is to hear them, not to plan what you will say next. Look at the person. Wait until they finish. Then answer what they actually said."
+    },
+    {
+     "t": "p",
+     "html": "Here is an example. In class, your friend is telling a story about her cat. You want to tell your own story about your dog. Wait. Let her finish. Then say something about her cat before you start yours. That is how a talk becomes a real talk, instead of two people taking turns to wait."
+    },
+    {
+     "t": "p",
+     "html": "Listening is a kind of gift. It costs nothing, but it tells the other person, \"What you say matters to me.\""
+    },
+    {
+     "t": "try",
+     "text": "In your next talk with a friend, count to three in your head after they finish speaking, before you answer. See how much more you hear."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Taking Turns &amp; Listening\"><defs><clipPath id=\"cv-taking-turns-listening\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-taking-turns-listening\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-taking-turns-listening)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FCE4EC\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#D81B60\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#E3F2FD\"/><g clip-path=\"url(#sc-taking-turns-listening)\"><rect x=\"22\" y=\"205\" width=\"256\" height=\"35\" fill=\"#A5D6A7\"/><rect x=\"56\" y=\"58\" width=\"68\" height=\"36\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><polygon points=\"84,94 96,112 104,94\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"#4DB6AC\"/><circle cx=\"90\" cy=\"76\" r=\"4\" fill=\"#4DB6AC\"/><circle cx=\"104\" cy=\"76\" r=\"4\" fill=\"#4DB6AC\"/><path d=\"M150 158 C132 145 137 132 145 137 C148 139 150 142 150 142 C150 142 152 139 155 137 C163 132 168 145 150 158 Z\" fill=\"#EC407A\"/><circle cx=\"100\" cy=\"146\" r=\"9\" fill=\"#FFD9B3\"/><path d=\"M91 146 a9 9 0 0 1 17 0 Z\" fill=\"#3E2723\"/><rect x=\"91\" y=\"156\" width=\"19\" height=\"30\" rx=\"6\" fill=\"#EF5350\"/><rect x=\"91\" y=\"186\" width=\"7\" height=\"22\" rx=\"3\" fill=\"#5D4037\"/><rect x=\"101\" y=\"186\" width=\"7\" height=\"22\" rx=\"3\" fill=\"#5D4037\"/><circle cx=\"200\" cy=\"146\" r=\"9\" fill=\"#FFD9B3\"/><path d=\"M191 146 a9 9 0 0 1 17 0 Z\" fill=\"#4E342E\"/><rect x=\"191\" y=\"156\" width=\"19\" height=\"30\" rx=\"6\" fill=\"#4DB6AC\"/><rect x=\"191\" y=\"186\" width=\"7\" height=\"22\" rx=\"3\" fill=\"#5D4037\"/><rect x=\"201\" y=\"186\" width=\"7\" height=\"22\" rx=\"3\" fill=\"#5D4037\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Taking Turns</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">&amp; Listening</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#AD1457\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#AD1457\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#AD1457\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"79\" y=\"372\" width=\"67\" height=\"26\" rx=\"13\" fill=\"#AD1457\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">LESSON</text><rect x=\"154\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#AD1457\" stroke-width=\"1.5\"/><text x=\"195\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#AD1457\">AGES 6-8</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "respecting-differences",
+   "title": "Respecting Differences",
+   "age": "9-11",
+   "type": "lesson",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "People are different, and that is a good thing. Different food, different clothes, different words, different ways of praying, different families."
+    },
+    {
+     "t": "p",
+     "html": "When we meet something different, we have two choices. We can laugh at it, or we can be curious about it. Curiosity is kinder. Ask a question. Taste the food. Learn the word. You might find a new favourite thing."
+    },
+    {
+     "t": "p",
+     "html": "Here is an example. A new child at school eats lunch that smells different from yours. Instead of saying \"yuck\", you could say, \"What is that? Can you tell me about it?\" The new child smiles, because you asked with respect, and you learn something new."
+    },
+    {
+     "t": "p",
+     "html": "Respect does not mean you have to like everything. It means you treat people the way you would like to be treated, even when they are different from you."
+    },
+    {
+     "t": "try",
+     "text": "Ask someone about one thing that is different in their family, and listen to their answer with an open heart. Then tell them one thing that is different in yours."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Respecting Differences\"><defs><clipPath id=\"cv-respecting-differences\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-respecting-differences\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-respecting-differences)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FCE4EC\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#D81B60\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#FFF8E1\"/><g clip-path=\"url(#sc-respecting-differences)\"><rect x=\"22\" y=\"196\" width=\"256\" height=\"44\" fill=\"#81C784\"/><line x1=\"90\" y1=\"196\" x2=\"90\" y2=\"120\" stroke=\"#2E7D32\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"105\" cy=\"100\" r=\"9\" fill=\"#FFD54F\"/><circle cx=\"98\" cy=\"113\" r=\"9\" fill=\"#FFD54F\"/><circle cx=\"82\" cy=\"113\" r=\"9\" fill=\"#FFD54F\"/><circle cx=\"75\" cy=\"100\" r=\"9\" fill=\"#FFD54F\"/><circle cx=\"82\" cy=\"87\" r=\"9\" fill=\"#FFD54F\"/><circle cx=\"98\" cy=\"87\" r=\"9\" fill=\"#FFD54F\"/><circle cx=\"90\" cy=\"100\" r=\"10\" fill=\"#8D6E63\"/><line x1=\"150\" y1=\"196\" x2=\"150\" y2=\"132\" stroke=\"#2E7D32\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M150 132 q-14 -18 0 -34 q14 16 0 34 Z\" fill=\"#F48FB1\"/><line x1=\"210\" y1=\"196\" x2=\"210\" y2=\"128\" stroke=\"#2E7D32\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"98\" r=\"9\" fill=\"#FFFFFF\"/><circle cx=\"223\" cy=\"108\" r=\"9\" fill=\"#FFFFFF\"/><circle cx=\"218\" cy=\"123\" r=\"9\" fill=\"#FFFFFF\"/><circle cx=\"202\" cy=\"123\" r=\"9\" fill=\"#FFFFFF\"/><circle cx=\"197\" cy=\"108\" r=\"9\" fill=\"#FFFFFF\"/><circle cx=\"210\" cy=\"112\" r=\"8\" fill=\"#FFD54F\"/><ellipse cx=\"233\" cy=\"72\" rx=\"6\" ry=\"4\" fill=\"#FFFFFF\" opacity=\"0.9\"/><ellipse cx=\"243\" cy=\"72\" rx=\"6\" ry=\"4\" fill=\"#FFFFFF\" opacity=\"0.9\"/><ellipse cx=\"238\" cy=\"78\" rx=\"10\" ry=\"7\" fill=\"#FFC107\"/><line x1=\"235\" y1=\"72\" x2=\"235\" y2=\"84\" stroke=\"#2d3436\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"241\" y1=\"72\" x2=\"241\" y2=\"84\" stroke=\"#2d3436\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M90 168 q-16 -4 -20 10 q12 8 20 -10 Z\" fill=\"#43A047\"/><path d=\"M210 164 q16 -4 20 10 q-12 8 -20 -10 Z\" fill=\"#43A047\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Respecting</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Differences</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#AD1457\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#AD1457\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#AD1457\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"75\" y=\"372\" width=\"67\" height=\"26\" rx=\"13\" fill=\"#AD1457\"/><text x=\"109\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">LESSON</text><rect x=\"150\" y=\"372\" width=\"89\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#AD1457\" stroke-width=\"1.5\"/><text x=\"195\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#AD1457\">AGES 9-11</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "caring-for-shared-things",
+   "title": "Caring for Shared Things",
+   "age": "9-11",
+   "type": "lesson",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Some things belong to everyone. The library books. The swings in the park. The pencils in the classroom. The ball at break time."
+    },
+    {
+     "t": "p",
+     "html": "When we care for shared things, they last longer and everyone can enjoy them. When we break them, or keep them for ourselves, everyone loses. A torn library book cannot be read by the next child. A broken swing cannot be swung on by anyone."
+    },
+    {
+     "t": "p",
+     "html": "Here is an example. You borrow a library book. You read it gently, keep it away from food and water, and bring it back on time. The next child gets a clean, whole book, just like you did. That is caring for shared things."
+    },
+    {
+     "t": "p",
+     "html": "Shared things are a test of character. Nobody is watching you when you use them. How you treat them shows what kind of person you are when no one is looking."
+    },
+    {
+     "t": "try",
+     "text": "This week, look after one shared thing as if it were your own favourite toy. Notice how it feels to care for something that belongs to everyone."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Caring for Shared Things\"><defs><clipPath id=\"cv-caring-for-shared-things\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-caring-for-shared-things\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-caring-for-shared-things)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FCE4EC\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#D81B60\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#E8F5E9\"/><g clip-path=\"url(#sc-caring-for-shared-things)\"><rect x=\"22\" y=\"200\" width=\"256\" height=\"40\" fill=\"#A5D6A7\"/><path d=\"M150 116 C132 103 137 90 145 95 C148 97 150 100 150 100 C150 100 152 97 155 95 C163 90 168 103 150 116 Z\" fill=\"#EC407A\"/><polygon points=\"110,152 150,144 150,178 110,184\" fill=\"#FFFFFF\" stroke=\"#B0BEC5\" stroke-width=\"2\"/><polygon points=\"150,144 190,152 190,184 150,178\" fill=\"#E3F2FD\" stroke=\"#B0BEC5\" stroke-width=\"2\"/><line x1=\"150\" y1=\"144\" x2=\"150\" y2=\"178\" stroke=\"#B0BEC5\" stroke-width=\"2\"/><line x1=\"62\" y1=\"200\" x2=\"80\" y2=\"118\" stroke=\"#8D6E63\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"106\" y1=\"200\" x2=\"80\" y2=\"118\" stroke=\"#8D6E63\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"158\" x2=\"94\" y2=\"158\" stroke=\"#8D6E63\" stroke-width=\"3\"/><rect x=\"68\" y=\"158\" width=\"30\" height=\"7\" rx=\"3\" fill=\"#4DB6AC\"/><circle cx=\"228\" cy=\"182\" r=\"17\" fill=\"#FFD54F\"/><path d=\"M213 174 q15 8 30 0\" stroke=\"#E65100\" stroke-width=\"3\" fill=\"none\"/><path d=\"M213 190 q15 -8 30 0\" stroke=\"#E65100\" stroke-width=\"3\" fill=\"none\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Caring for</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Shared Things</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#AD1457\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#AD1457\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#AD1457\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"75\" y=\"372\" width=\"67\" height=\"26\" rx=\"13\" fill=\"#AD1457\"/><text x=\"109\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">LESSON</text><rect x=\"150\" y=\"372\" width=\"89\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#AD1457\" stroke-width=\"1.5\"/><text x=\"195\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#AD1457\">AGES 9-11</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "speaking-truth-kindly",
+   "title": "Speaking Truth Kindly",
+   "age": "12+",
+   "type": "lesson",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "We have already learned that truth and kindness are two different things, and we need both. Speaking truth kindly means saying what is true without hurting someone more than you must."
+    },
+    {
+     "t": "p",
+     "html": "It is not kind to lie to spare someone's feelings, and it is not honest to be cruel and call it truth. The trick is to find words that are both true and kind."
+    },
+    {
+     "t": "p",
+     "html": "Here is an example. Your friend shows you a drawing she worked hard on. You do not think it is her best work. You could say, \"That is rubbish.\" That is honest, but it is cruel. Or you could say, \"I can see you worked hard on the colours. What if you added more sky?\" That is honest too, and it is kind. It tells the truth, and it helps."
+    },
+    {
+     "t": "p",
+     "html": "Before you speak a hard truth, ask yourself three questions. Is it true? Is it kind? Is it needed? If the answer to all three is yes, then say it, gently."
+    },
+    {
+     "t": "try",
+     "text": "Think of something true that is hard to say. Practise saying it in a kind way, with a kind word first. How does it sound different?"
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Speaking Truth Kindly\"><defs><clipPath id=\"cv-speaking-truth-kindly\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-speaking-truth-kindly\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-speaking-truth-kindly)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FCE4EC\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#D81B60\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#FCE4EC\"/><g clip-path=\"url(#sc-speaking-truth-kindly)\"><rect x=\"70\" y=\"66\" width=\"160\" height=\"92\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><polygon points=\"128,158 150,186 162,158\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><path d=\"M150 119 C126 102 132 84 143 91 C148 94 150 97 150 97 C150 97 152 94 157 91 C168 84 174 102 150 119 Z\" fill=\"#EC407A\"/><path d=\"M100 86 Q103 89 106 92 Q103 95 100 98 Q97 95 94 92 Q97 89 100 86 Z\" fill=\"#F9A825\"/><path d=\"M200 86 Q203 89 206 92 Q203 95 200 98 Q197 95 194 92 Q197 89 200 86 Z\" fill=\"#F9A825\"/><rect x=\"22\" y=\"205\" width=\"256\" height=\"35\" fill=\"#F8BBD0\"/><line x1=\"82\" y1=\"207\" x2=\"82\" y2=\"221\" stroke=\"#43A047\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M82 241 q-16 -4 -20 10 q14 8 20 -10 Z\" fill=\"#43A047\"/><circle cx=\"82\" cy=\"189\" r=\"6\" fill=\"#F48FB1\"/><circle cx=\"91\" cy=\"195\" r=\"6\" fill=\"#F48FB1\"/><circle cx=\"87\" cy=\"205\" r=\"6\" fill=\"#F48FB1\"/><circle cx=\"77\" cy=\"205\" r=\"6\" fill=\"#F48FB1\"/><circle cx=\"73\" cy=\"195\" r=\"6\" fill=\"#F48FB1\"/><circle cx=\"82\" cy=\"198\" r=\"5\" fill=\"#FFD54F\"/><line x1=\"218\" y1=\"209\" x2=\"218\" y2=\"221\" stroke=\"#43A047\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M218 243 q-16 -4 -20 10 q14 8 20 -10 Z\" fill=\"#43A047\"/><circle cx=\"218\" cy=\"191\" r=\"6\" fill=\"#FFFFFF\"/><circle cx=\"227\" cy=\"197\" r=\"6\" fill=\"#FFFFFF\"/><circle cx=\"223\" cy=\"207\" r=\"6\" fill=\"#FFFFFF\"/><circle cx=\"213\" cy=\"207\" r=\"6\" fill=\"#FFFFFF\"/><circle cx=\"209\" cy=\"197\" r=\"6\" fill=\"#FFFFFF\"/><circle cx=\"218\" cy=\"200\" r=\"5\" fill=\"#FFD54F\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Speaking Truth</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Kindly</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#AD1457\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#AD1457\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#AD1457\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"79\" y=\"372\" width=\"67\" height=\"26\" rx=\"13\" fill=\"#AD1457\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">LESSON</text><rect x=\"154\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#AD1457\" stroke-width=\"1.5\"/><text x=\"195\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#AD1457\">AGES 12+</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "standing-up-for-what-is-right",
+   "title": "Standing Up for What Is Right",
+   "age": "12+",
+   "type": "lesson",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Sometimes you will see something that is not right. Someone being teased. Someone being left out. Something being broken on purpose. It can feel scary to speak up."
+    },
+    {
+     "t": "p",
+     "html": "But standing up does not always mean shouting. It can mean saying, \"Stop, that is not fair.\" It can mean walking over to the person who is left out and sitting with them. It can mean telling a teacher or a parent. Standing up means you do not just watch."
+    },
+    {
+     "t": "p",
+     "html": "Here is an example. You see two children laughing at a younger child in the playground. You walk over and say, \"Come and play with us instead.\" The younger child smiles, and the laughing stops. You did not shout. You did not fight. You just stood up."
+    },
+    {
+     "t": "p",
+     "html": "It takes courage to stand up, and courage grows each time you use it. The first time is the hardest. After that, it gets easier, and others often stand up beside you."
+    },
+    {
+     "t": "try",
+     "text": "Think of one thing you would stand up for. Tell a friend or a grown up about it, so you are ready when the moment comes."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Standing Up for What Is Right\"><defs><clipPath id=\"cv-standing-up-for-what-is-right\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-standing-up-for-what-is-right\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-standing-up-for-what-is-right)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FCE4EC\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#D81B60\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#E3F2FD\"/><g clip-path=\"url(#sc-standing-up-for-what-is-right)\"><circle cx=\"56\" cy=\"52\" r=\"13\" fill=\"#FFD54F\"/><line x1=\"73\" y1=\"52\" x2=\"81\" y2=\"52\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"68\" y1=\"64\" x2=\"74\" y2=\"70\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"69\" x2=\"56\" y2=\"77\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"44\" y1=\"64\" x2=\"38\" y2=\"70\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"39\" y1=\"52\" x2=\"31\" y2=\"52\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"44\" y1=\"40\" x2=\"38\" y2=\"34\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"35\" x2=\"56\" y2=\"27\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"68\" y1=\"40\" x2=\"74\" y2=\"34\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M214 60 q6 -8 12 0 q6 -8 12 0\" stroke=\"#5D4037\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M242 84 q5 -6 10 0 q5 -6 10 0\" stroke=\"#5D4037\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M22 240 L22 222 Q 90 190 150 210 T 278 204 L278 240 Z\" fill=\"#A5D6A7\"/><path d=\"M22 240 L22 236 Q 110 208 190 226 T 278 220 L278 240 Z\" fill=\"#81C784\"/><circle cx=\"142\" cy=\"145\" r=\"8\" fill=\"#FFD9B3\"/><path d=\"M134 145 a8 8 0 0 1 15 0 Z\" fill=\"#3E2723\"/><rect x=\"134\" y=\"154\" width=\"17\" height=\"27\" rx=\"5\" fill=\"#EF5350\"/><rect x=\"134\" y=\"181\" width=\"6\" height=\"19\" rx=\"3\" fill=\"#5D4037\"/><rect x=\"143\" y=\"181\" width=\"6\" height=\"19\" rx=\"3\" fill=\"#5D4037\"/><line x1=\"166\" y1=\"200\" x2=\"166\" y2=\"128\" stroke=\"#8D6E63\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"166,128 196,137 166,147\" fill=\"#4DB6AC\"/></g></g><text x=\"157\" y=\"270\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Standing Up</text><text x=\"157\" y=\"296\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">for What</text><text x=\"157\" y=\"322\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Is Right</text><line x1=\"128\" y1=\"339\" x2=\"144\" y2=\"339\" stroke=\"#AD1457\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"339\" r=\"3.5\" fill=\"#AD1457\"/><line x1=\"170\" y1=\"339\" x2=\"186\" y2=\"339\" stroke=\"#AD1457\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"79\" y=\"372\" width=\"67\" height=\"26\" rx=\"13\" fill=\"#AD1457\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">LESSON</text><rect x=\"154\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#AD1457\" stroke-width=\"1.5\"/><text x=\"195\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#AD1457\">AGES 12+</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  }
+ ]
+}

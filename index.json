@@ -1,0 +1,55 @@
+{
+ "version": 1,
+ "updated": "2026-12-10",
+ "tabs": [
+  {
+   "id": "critical",
+   "title": "Critical Thinking",
+   "subtitle": "Ask big questions and think carefully about the world around us.",
+   "color": "#FFE0B2",
+   "file": "critical.json"
+  },
+  {
+   "id": "rhymes",
+   "title": "Rhymes & Poems",
+   "subtitle": "Sing, clap and feel the rhythm of nature and friendship.",
+   "color": "#B2EBF2",
+   "file": "rhymes.json"
+  },
+  {
+   "id": "commune",
+   "title": "The Commune",
+   "subtitle": "Stories of friends living, working and caring for each other.",
+   "color": "#C8E6C9",
+   "file": "commune.json"
+  },
+  {
+   "id": "ecology",
+   "title": "Social Ecology",
+   "subtitle": "How people and nature live as one big family.",
+   "color": "#DCEDC8",
+   "file": "ecology.json"
+  },
+  {
+   "id": "stories",
+   "title": "Stories & Fairy Tales",
+   "subtitle": "Magical tales with hearts of gold and lessons for life.",
+   "color": "#F8BBD0",
+   "file": "stories.json"
+  },
+  {
+   "id": "printables",
+   "title": "Printable Activity Sheets",
+   "subtitle": "Colour, cut, think and create. Perfect for home or classroom.",
+   "color": "#FFF9C4",
+   "file": "printables.json"
+  },
+  {
+   "id": "ethics",
+   "title": "Ethics & Etiquettes",
+   "subtitle": "How we treat each other and the Earth with kindness and care.",
+   "color": "#FCE4EC",
+   "file": "ethics.json"
+  }
+ ]
+}

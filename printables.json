@@ -1,0 +1,176 @@
+{
+ "id": "printables",
+ "title": "Printable Activity Sheets",
+ "subtitle": "Colour, cut, think and create. Perfect for home or classroom.",
+ "color": "#FFF9C4",
+ "items": [
+  {
+   "id": "my-neighbourhood-map",
+   "title": "My Neighbourhood Map",
+   "age": "6-8",
+   "type": "activity",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Draw a map of the place where you live, and see your neighbourhood with fresh eyes. You will need a big sheet of paper, pencils and colours."
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Draw your house in the middle of the paper.",
+      "Draw your street, and the streets around it.",
+      "Add your school, the park, the shops, and all the trees you can remember.",
+      "Mark the places where you feel happy with a gold star.",
+      "Mark the places where you would like a tree, a bench or a flower bed with a green circle.",
+      "Show your map to your family and talk about what makes your neighbourhood good, and what would make it better."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Maps help us see that a neighbourhood is not just roads and houses. It is the people, the trees and the places we love, all joined together."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"My Neighbourhood Map\"><defs><clipPath id=\"cv-my-neighbourhood-map\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-my-neighbourhood-map\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-my-neighbourhood-map)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FFF9C4\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#F9A825\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#FFFDE7\"/><g clip-path=\"url(#sc-my-neighbourhood-map)\"><rect x=\"44\" y=\"44\" width=\"212\" height=\"162\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><path d=\"M60 124 H240\" stroke=\"#B0BEC5\" stroke-width=\"6\" stroke-dasharray=\"10 6\" stroke-linecap=\"round\"/><path d=\"M150 60 V190\" stroke=\"#B0BEC5\" stroke-width=\"6\" stroke-dasharray=\"10 6\" stroke-linecap=\"round\"/><path d=\"M60 170 Q120 150 180 172 T240 166\" stroke=\"#4FC3F7\" stroke-width=\"5\" fill=\"none\"/><rect x=\"84\" y=\"91\" width=\"40\" height=\"25\" fill=\"#FFE0B2\"/><polygon points=\"78,91 104,74 130,91\" fill=\"#E57373\"/><rect x=\"97\" y=\"90\" width=\"14\" height=\"26\" rx=\"3\" fill=\"#8D6E63\"/><rect x=\"92\" y=\"101\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#E1F5FE\"/><rect x=\"104\" y=\"101\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#E1F5FE\"/><rect x=\"201\" y=\"99\" width=\"6\" height=\"17\" rx=\"3\" fill=\"#8D6E63\"/><circle cx=\"204\" cy=\"89\" r=\"13\" fill=\"#43A047\"/><circle cx=\"194\" cy=\"95\" r=\"9\" fill=\"#66BB6A\"/><circle cx=\"214\" cy=\"95\" r=\"9\" fill=\"#66BB6A\"/><ellipse cx=\"108\" cy=\"162\" rx=\"22\" ry=\"10\" fill=\"#A5D6A7\"/><polygon points=\"204.0,141.0 206.9,148.0 214.5,148.6 208.7,153.5 210.5,160.9 204.0,156.9 197.5,160.9 199.3,153.5 193.5,148.6 201.1,148.0\" fill=\"#F9A825\"/><circle cx=\"228\" cy=\"70\" r=\"17\" fill=\"#FFF8E1\" stroke=\"#8D6E63\" stroke-width=\"2\"/><polygon points=\"228,58 232,70 228,82 224,70\" fill=\"#E57373\"/><text x=\"228\" y=\"104\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#8D6E63\">N</text></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#2d3436\">My</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#2d3436\">Neighbourhood Map</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#E65100\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"71\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#E65100\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">ACTIVITY</text><rect x=\"161\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#E65100\" stroke-width=\"1.5\"/><text x=\"202\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#E65100\">AGES 6-8</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "kindness-tree-colouring",
+   "title": "Kindness Tree Colouring",
+   "age": "6-8",
+   "type": "activity",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Grow a tree that is made of kind deeds. You will need paper, pencils and colours."
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Draw a big tree with bare branches on your paper.",
+      "Colour the trunk brown, the sky blue and the grass green.",
+      "Every time you do something kind, draw a leaf on the tree and colour it green.",
+      "Write the kind thing on the leaf, so you remember it.",
+      "At the end of the week, count your leaves. How many did your tree grow?",
+      "Show your tree to your class. Whose tree has the most leaves, and what kind things did they do?"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "A kindness tree reminds us that kind deeds are real, even if we cannot hold them in our hands. Every leaf is a moment when you made the world a little better."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Kindness Tree Colouring\"><defs><clipPath id=\"cv-kindness-tree-colouring\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-kindness-tree-colouring\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-kindness-tree-colouring)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FFF9C4\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#F9A825\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#F1F8E9\"/><g clip-path=\"url(#sc-kindness-tree-colouring)\"><rect x=\"22\" y=\"206\" width=\"256\" height=\"34\" fill=\"#A5D6A7\"/><path d=\"M150 206 L150 142\" stroke=\"#8D6E63\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M150 168 L120 134\" stroke=\"#8D6E63\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M150 156 L182 126\" stroke=\"#8D6E63\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M150 142 L150 112\" stroke=\"#8D6E63\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M150 132 L128 110\" stroke=\"#8D6E63\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M116 135 C103 126 106 116 112 120 C115 121 116 123 116 123 C116 123 117 121 120 120 C126 116 129 126 116 135 Z\" fill=\"#F48FB1\"/><path d=\"M186 127 C174 118 177 109 183 112 C185 114 186 116 186 116 C186 116 187 114 189 112 C195 109 198 118 186 127 Z\" fill=\"#EC407A\"/><ellipse cx=\"150\" cy=\"104\" rx=\"10\" ry=\"6\" fill=\"#66BB6A\" transform=\"rotate(-25 150 104)\"/><ellipse cx=\"130\" cy=\"142\" rx=\"9\" ry=\"5\" fill=\"#FFD54F\" transform=\"rotate(-20 130 142)\"/><ellipse cx=\"172\" cy=\"142\" rx=\"9\" ry=\"5\" fill=\"#81C784\" transform=\"rotate(20 172 142)\"/><rect x=\"88\" y=\"206\" width=\"9\" height=\"26\" rx=\"3\" fill=\"#EF5350\" transform=\"rotate(-12 92 218)\"/><rect x=\"108\" y=\"206\" width=\"9\" height=\"26\" rx=\"3\" fill=\"#FFD54F\"/><rect x=\"128\" y=\"206\" width=\"9\" height=\"26\" rx=\"3\" fill=\"#4DB6AC\" transform=\"rotate(12 132 218)\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Kindness Tree</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Colouring</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#E65100\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"71\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#E65100\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">ACTIVITY</text><rect x=\"161\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#E65100\" stroke-width=\"1.5\"/><text x=\"202\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#E65100\">AGES 6-8</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "ecosystem-detective-worksheet",
+   "title": "Ecosystem Detective Worksheet",
+   "age": "9-11",
+   "type": "activity",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Put on your detective hat and find out who needs whom in your garden or park. You will need paper, a pencil, and a quiet place outside."
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Sit quietly for five minutes and watch. What moves? What grows?",
+      "Write down every living thing you see, birds, insects, plants, and even worms.",
+      "Draw each one in a circle on your paper.",
+      "Draw a line between things that need each other, like a bee and a flower, or a bird and a tree.",
+      "Count how many lines you drew. The more lines, the stronger the web.",
+      "Ask yourself, what would happen if one of these things went away? Which other things would feel it?"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Good detectives do not just look. They ask questions, and they follow the clues until they see the whole web."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Ecosystem Detective Worksheet\"><defs><clipPath id=\"cv-ecosystem-detective-worksheet\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-ecosystem-detective-worksheet\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-ecosystem-detective-worksheet)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FFF9C4\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#F9A825\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#E8F5E9\"/><g clip-path=\"url(#sc-ecosystem-detective-worksheet)\"><rect x=\"156\" y=\"152\" width=\"106\" height=\"70\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><line x1=\"168\" y1=\"170\" x2=\"250\" y2=\"170\" stroke=\"#B2EBF2\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"168\" y1=\"184\" x2=\"250\" y2=\"184\" stroke=\"#B2EBF2\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"168\" y1=\"198\" x2=\"228\" y2=\"198\" stroke=\"#B2EBF2\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M170 166 l5 5 9 -10\" stroke=\"#43A047\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"112\" cy=\"112\" r=\"48\" fill=\"rgba(255,255,255,0.4)\" stroke=\"#007C91\" stroke-width=\"9\"/><line x1=\"146\" y1=\"146\" x2=\"184\" y2=\"184\" stroke=\"#007C91\" stroke-width=\"11\" stroke-linecap=\"round\"/><ellipse cx=\"104\" cy=\"118\" rx=\"16\" ry=\"9\" fill=\"#43A047\" transform=\"rotate(-28 104 118)\"/><line x1=\"92\" y1=\"126\" x2=\"76\" y2=\"138\" stroke=\"#2E7D32\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"128\" cy=\"128\" rx=\"11\" ry=\"7\" fill=\"#2d3436\"/><line x1=\"120\" y1=\"122\" x2=\"112\" y2=\"116\" stroke=\"#2d3436\" stroke-width=\"2\"/><line x1=\"136\" y1=\"122\" x2=\"144\" y2=\"116\" stroke=\"#2d3436\" stroke-width=\"2\"/><line x1=\"120\" y1=\"134\" x2=\"112\" y2=\"140\" stroke=\"#2d3436\" stroke-width=\"2\"/><line x1=\"136\" y1=\"134\" x2=\"144\" y2=\"140\" stroke=\"#2d3436\" stroke-width=\"2\"/></g></g><text x=\"157\" y=\"270\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Ecosystem</text><text x=\"157\" y=\"296\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Detective</text><text x=\"157\" y=\"322\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Worksheet</text><line x1=\"128\" y1=\"339\" x2=\"144\" y2=\"339\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"339\" r=\"3.5\" fill=\"#E65100\"/><line x1=\"170\" y1=\"339\" x2=\"186\" y2=\"339\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"68\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#E65100\"/><text x=\"109\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">ACTIVITY</text><rect x=\"157\" y=\"372\" width=\"89\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#E65100\" stroke-width=\"1.5\"/><text x=\"202\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#E65100\">AGES 9-11</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "fair-share-puzzle",
+   "title": "Fair Share Puzzle",
+   "age": "9-11",
+   "type": "activity",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Is fair the same as equal? Try this puzzle and find out. You will need paper, scissors, and twelve small counters, like buttons or dried beans."
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Cut out three paper plates.",
+      "Put the twelve counters in a pile in the middle.",
+      "Share them equally between the three plates. How many does each plate get?",
+      "Now try this. One plate belongs to someone who is very hungry. Share the counters again, but fairly this time, not equally.",
+      "Talk about the difference. When is equal fair, and when is fair different from equal?",
+      "Write one sentence about what fair means to you, and keep it somewhere you can see it."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Fairness is a puzzle we solve every day, at home, at school and in the world. The more we practise, the better we get at it."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Fair Share Puzzle\"><defs><clipPath id=\"cv-fair-share-puzzle\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-fair-share-puzzle\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-fair-share-puzzle)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FFF9C4\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#F9A825\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#FFF3E0\"/><g clip-path=\"url(#sc-fair-share-puzzle)\"><path d=\"M70 118 Q150 78 230 118\" stroke=\"#8D6E63\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"6 6\"/><polygon points=\"230,118 216,112 218,126\" fill=\"#8D6E63\"/><ellipse cx=\"70\" cy=\"150\" rx=\"44\" ry=\"15\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><ellipse cx=\"150\" cy=\"150\" rx=\"44\" ry=\"15\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><ellipse cx=\"230\" cy=\"150\" rx=\"44\" ry=\"15\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><circle cx=\"54\" cy=\"146\" r=\"6\" fill=\"#EF5350\"/><circle cx=\"70\" cy=\"146\" r=\"6\" fill=\"#4DB6AC\"/><circle cx=\"86\" cy=\"146\" r=\"6\" fill=\"#FFD54F\"/><circle cx=\"54\" cy=\"156\" r=\"6\" fill=\"#9575CD\"/><circle cx=\"70\" cy=\"156\" r=\"6\" fill=\"#F48FB1\"/><circle cx=\"86\" cy=\"156\" r=\"6\" fill=\"#66BB6A\"/><circle cx=\"134\" cy=\"146\" r=\"6\" fill=\"#EF5350\"/><circle cx=\"150\" cy=\"146\" r=\"6\" fill=\"#4DB6AC\"/><circle cx=\"166\" cy=\"146\" r=\"6\" fill=\"#FFD54F\"/><circle cx=\"214\" cy=\"146\" r=\"6\" fill=\"#EF5350\"/><circle cx=\"230\" cy=\"146\" r=\"6\" fill=\"#4DB6AC\"/><circle cx=\"246\" cy=\"146\" r=\"6\" fill=\"#FFD54F\"/><rect x=\"22\" y=\"206\" width=\"256\" height=\"34\" fill=\"#FFF3E0\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Fair Share</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Puzzle</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#E65100\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"68\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#E65100\"/><text x=\"109\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">ACTIVITY</text><rect x=\"157\" y=\"372\" width=\"89\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#E65100\" stroke-width=\"1.5\"/><text x=\"202\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#E65100\">AGES 9-11</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "design-your-ideal-commune",
+   "title": "Design Your Ideal Commune",
+   "age": "12+",
+   "type": "activity",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Imagine you could build a village where everyone shares and everyone belongs. What would it look like? You will need a big sheet of paper, pencils and colours."
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Draw a village with houses for everyone, big enough for families and small enough to feel friendly.",
+      "Add a shared garden, a well, a library and a playground.",
+      "Draw the people, and show what they share, bread, tools, stories, songs.",
+      "Write three rules for your village. What matters most to you?",
+      "Give your village a name, and draw a sign for it at the entrance.",
+      "Show your drawing to a friend and ask what they would add. A good village grows with new ideas."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "There is no one right answer. Every ideal village looks different, because every person dreams a little differently. The best villages are the ones we dream up together."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Design Your Ideal Commune\"><defs><clipPath id=\"cv-design-your-ideal-commune\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-design-your-ideal-commune\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-design-your-ideal-commune)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FFF9C4\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#F9A825\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#E3F2FD\"/><g clip-path=\"url(#sc-design-your-ideal-commune)\"><circle cx=\"52\" cy=\"46\" r=\"12\" fill=\"#FFD54F\"/><line x1=\"68\" y1=\"46\" x2=\"76\" y2=\"46\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"63\" y1=\"57\" x2=\"69\" y2=\"63\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"62\" x2=\"52\" y2=\"70\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"41\" y1=\"57\" x2=\"35\" y2=\"63\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"46\" x2=\"28\" y2=\"46\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"41\" y1=\"35\" x2=\"35\" y2=\"29\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"30\" x2=\"52\" y2=\"22\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"63\" y1=\"35\" x2=\"69\" y2=\"29\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"22\" y=\"200\" width=\"256\" height=\"40\" fill=\"#A5D6A7\"/><rect x=\"53\" y=\"166\" width=\"58\" height=\"36\" fill=\"#FFE0B2\"/><polygon points=\"47,166 82,142 117,166\" fill=\"#E57373\"/><rect x=\"75\" y=\"176\" width=\"14\" height=\"26\" rx=\"3\" fill=\"#8D6E63\"/><rect x=\"61\" y=\"176\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#E1F5FE\"/><rect x=\"91\" y=\"176\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#E1F5FE\"/><rect x=\"173\" y=\"166\" width=\"58\" height=\"36\" fill=\"#E1F5FE\"/><polygon points=\"167,166 202,142 237,166\" fill=\"#4DB6AC\"/><rect x=\"195\" y=\"176\" width=\"14\" height=\"26\" rx=\"3\" fill=\"#8D6E63\"/><rect x=\"181\" y=\"176\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#E1F5FE\"/><rect x=\"211\" y=\"176\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#E1F5FE\"/><rect x=\"122\" y=\"190\" width=\"56\" height=\"12\" rx=\"4\" fill=\"#8D6E63\"/><line x1=\"132\" y1=\"190\" x2=\"132\" y2=\"178\" stroke=\"#43A047\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"190\" x2=\"150\" y2=\"176\" stroke=\"#43A047\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"168\" y1=\"190\" x2=\"168\" y2=\"178\" stroke=\"#43A047\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"140\" y=\"168\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#B0BEC5\"/><polygon points=\"136,168 150,156 164,168\" fill=\"#E57373\"/><rect x=\"232\" y=\"176\" width=\"26\" height=\"20\" rx=\"3\" fill=\"#5C6BC0\" transform=\"rotate(-8 245 186)\"/><rect x=\"236\" y=\"180\" width=\"18\" height=\"12\" rx=\"2\" fill=\"#FFFFFF\" transform=\"rotate(-8 245 186)\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Design Your</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Ideal Commune</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#E65100\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"71\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#E65100\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">ACTIVITY</text><rect x=\"161\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#E65100\" stroke-width=\"1.5\"/><text x=\"202\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#E65100\">AGES 12+</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "ethics-reflection-journal",
+   "title": "Ethics Reflection Journal",
+   "age": "12+",
+   "type": "activity",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "A journal is a quiet friend you can talk to every day. It helps you see how you are growing. You will need a notebook and a pencil."
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Each evening, write the date at the top of a new page.",
+      "Write one kind thing you did today.",
+      "Write one thing you wish you had done better.",
+      "Write how each one made you feel.",
+      "Write one thing you will try tomorrow.",
+      "At the end of the week, read your pages again and see how you have grown. What changed?"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "You do not need to write a lot. Three or four honest lines are enough. The journal is not for showing off. It is for you, and for the person you are becoming."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Ethics Reflection Journal\"><defs><clipPath id=\"cv-ethics-reflection-journal\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-ethics-reflection-journal\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-ethics-reflection-journal)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FFF9C4\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#F9A825\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#FCE4EC\"/><g clip-path=\"url(#sc-ethics-reflection-journal)\"><polygon points=\"62,92 150,80 150,202 62,212\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><polygon points=\"150,80 238,92 238,212 150,202\" fill=\"#FFF8E1\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><line x1=\"150\" y1=\"80\" x2=\"150\" y2=\"202\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><line x1=\"76\" y1=\"112\" x2=\"138\" y2=\"104\" stroke=\"#B2EBF2\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"132\" x2=\"138\" y2=\"124\" stroke=\"#B2EBF2\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"152\" x2=\"138\" y2=\"144\" stroke=\"#B2EBF2\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"162\" y1=\"104\" x2=\"224\" y2=\"112\" stroke=\"#B2EBF2\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"162\" y1=\"124\" x2=\"224\" y2=\"132\" stroke=\"#B2EBF2\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"162\" y1=\"144\" x2=\"224\" y2=\"152\" stroke=\"#B2EBF2\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M104 176 C89 165 93 154 100 158 C103 160 104 162 104 162 C104 162 105 160 108 158 C115 154 119 165 104 176 Z\" fill=\"#EC407A\"/><polygon points=\"196,196 232,206 226,216 190,206\" fill=\"#FFD54F\"/><polygon points=\"232,206 242,209 226,216\" fill=\"#2d3436\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#2d3436\">Ethics Reflection</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#2d3436\">Journal</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#E65100\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"71\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#E65100\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">ACTIVITY</text><rect x=\"161\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#E65100\" stroke-width=\"1.5\"/><text x=\"202\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#E65100\">AGES 12+</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  }
+ ]
+}

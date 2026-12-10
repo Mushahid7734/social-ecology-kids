@@ -1,0 +1,346 @@
+{
+ "id": "stories",
+ "title": "Stories & Fairy Tales",
+ "subtitle": "Magical tales with hearts of gold and lessons for life.",
+ "color": "#F8BBD0",
+ "items": [
+  {
+   "id": "the-girl-who-spoke-to-rivers",
+   "title": "The Girl Who Spoke to Rivers",
+   "age": "6-8",
+   "type": "story",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "By a slow river, in a village of small white houses, there lived a girl called Mina. Every morning, before breakfast, she went down to the river bank and talked to the water."
+    },
+    {
+     "t": "p",
+     "html": "\"Good morning, River,\" she would say. \"Did you sleep well? Did the moon keep you company?\""
+    },
+    {
+     "t": "p",
+     "html": "The river never answered in words, but Mina was sure it listened. The water gurgled over the stones. The reeds nodded. And Mina felt, in her heart, that the river was her friend."
+    },
+    {
+     "t": "p",
+     "html": "One morning, the river sounded different. Its voice was slow and tired. Its water, which was usually clear as glass, had turned grey. Old cans and plastic bags floated on its surface, and the fish hid under the stones."
+    },
+    {
+     "t": "p",
+     "html": "\"What is wrong, River?\" asked Mina."
+    },
+    {
+     "t": "p",
+     "html": "The river gurgled sadly, and Mina understood. The river was sick, and the sickness came from the village itself. People had been throwing their rubbish into the water for years, a little at a time, until a little had become a lot."
+    },
+    {
+     "t": "p",
+     "html": "Mina ran home and told her mother. Her mother sighed. \"Everyone knows the river is dirty,\" she said. \"But one person cannot clean a whole river.\""
+    },
+    {
+     "t": "p",
+     "html": "\"Then I will find more than one person,\" said Mina."
+    },
+    {
+     "t": "p",
+     "html": "She went to the school and told her friends. She went to the bakery and told the baker. She went to the blacksmith and told him too. And the next morning, twenty children and ten grown ups came down to the river with buckets, gloves and sacks."
+    },
+    {
+     "t": "p",
+     "html": "They worked all day. They pulled out cans and bags and old shoes. They built a little fence of sticks at the bend of the river, to catch anything that floated down. And they put up a sign that said, \"This river is our friend. Please keep it clean.\""
+    },
+    {
+     "t": "p",
+     "html": "It did not happen in one day. But week by week, the water grew clearer. The fish came back. The kingfisher returned to the old willow tree."
+    },
+    {
+     "t": "p",
+     "html": "And every morning, Mina still goes down to the river bank. \"Good morning, River,\" she says. And now the river answers in a bright, happy voice, because someone listened, and then did something about it."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"The Girl Who Spoke to Rivers\"><defs><clipPath id=\"cv-the-girl-who-spoke-to-rivers\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-the-girl-who-spoke-to-rivers\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-the-girl-who-spoke-to-rivers)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#F8BBD0\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#EC407A\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#E1F5FE\"/><g clip-path=\"url(#sc-the-girl-who-spoke-to-rivers)\"><circle cx=\"240\" cy=\"48\" r=\"13\" fill=\"#FFD54F\"/><line x1=\"257\" y1=\"48\" x2=\"265\" y2=\"48\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"252\" y1=\"60\" x2=\"258\" y2=\"66\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"65\" x2=\"240\" y2=\"73\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"60\" x2=\"222\" y2=\"66\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"223\" y1=\"48\" x2=\"215\" y2=\"48\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"36\" x2=\"222\" y2=\"30\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"31\" x2=\"240\" y2=\"23\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"252\" y1=\"36\" x2=\"258\" y2=\"30\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M22 190 Q60 176 100 190 T180 190 T278 190 L278 240 L22 240 Z\" fill=\"#4FC3F7\"/><path d=\"M22 204 Q60 192 100 204 T180 204 T278 204\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\" opacity=\"0.7\"/><path d=\"M180 190 Q200 158 220 190\" stroke=\"#B3E5FC\" stroke-width=\"3\" fill=\"none\"/><ellipse cx=\"200\" cy=\"168\" rx=\"13\" ry=\"7\" fill=\"#FF8A65\"/><polygon points=\"189,168 180,161 180,175\" fill=\"#FF8A65\"/><circle cx=\"205\" cy=\"166\" r=\"1\" fill=\"#2d3436\"/><circle cx=\"92\" cy=\"126\" r=\"10\" fill=\"#FFD9B3\"/><path d=\"M82 126 a10 10 0 0 1 20 0 Z\" fill=\"#4E342E\"/><rect x=\"81\" y=\"138\" width=\"22\" height=\"35\" rx=\"7\" fill=\"#4DB6AC\"/><rect x=\"82\" y=\"173\" width=\"8\" height=\"25\" rx=\"3\" fill=\"#5D4037\"/><rect x=\"94\" y=\"173\" width=\"8\" height=\"25\" rx=\"3\" fill=\"#5D4037\"/><path d=\"M210 196 l4 -26 M222 196 l-2 -28 M234 196 l6 -24\" stroke=\"#43A047\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"214\" cy=\"168\" rx=\"5\" ry=\"8\" fill=\"#66BB6A\"/><ellipse cx=\"224\" cy=\"166\" rx=\"5\" ry=\"8\" fill=\"#81C784\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#2d3436\">The Girl Who</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#2d3436\">Spoke to Rivers</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#C2185B\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#C2185B\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#C2185B\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"82\" y=\"372\" width=\"60\" height=\"26\" rx=\"13\" fill=\"#C2185B\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">STORY</text><rect x=\"150\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#C2185B\" stroke-width=\"1.5\"/><text x=\"191\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#C2185B\">AGES 6-8</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "the-fox-and-the-village-bell",
+   "title": "The Fox and the Village Bell",
+   "age": "6-8",
+   "type": "story",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "In a village at the edge of a great forest, there stood a tall tower with a big brass bell. When danger came, when fire broke out or wolves came near, the bell would ring, and everyone would run to help."
+    },
+    {
+     "t": "p",
+     "html": "A young fox called Rusty lived in the forest, and he loved the sound of the bell more than anything in the world. It was deep and golden, and it made his whiskers tingle."
+    },
+    {
+     "t": "p",
+     "html": "One quiet afternoon, when no one was looking, Rusty crept up the tower steps, took the rope in his teeth, and rang the bell. Bong! Bong! Bong!"
+    },
+    {
+     "t": "p",
+     "html": "The villagers came running with buckets and sticks, ready for danger. But there was no danger. There was only Rusty, sitting on the tower steps, looking very pleased with himself."
+    },
+    {
+     "t": "p",
+     "html": "\"Naughty fox!\" cried the blacksmith. \"Do not ring the bell unless there is danger.\""
+    },
+    {
+     "t": "p",
+     "html": "But Rusty could not resist. The next week, he rang it again. And the week after that, he rang it twice. Soon, when the bell rang, the villagers only yawned. \"It is just that fox again,\" they said, and went back to their work."
+    },
+    {
+     "t": "p",
+     "html": "Then one hot night, a real fire started in the barn. The hay caught alight, and the flames climbed higher and higher. Rusty saw it from the forest and ran to the tower as fast as his legs could carry him. He rang the bell with all his strength. Bong! Bong! Bong!"
+    },
+    {
+     "t": "p",
+     "html": "Nobody came. They thought it was just the fox again."
+    },
+    {
+     "t": "p",
+     "html": "Rusty knew he had to do something else. He ran down to the square and barked and barked until the baker's dog woke up. The dog barked too, and then the baker woke up, and he saw the flames."
+    },
+    {
+     "t": "p",
+     "html": "\"Fire!\" shouted the baker, and this time the whole village came running with buckets of water. They worked all night, and by morning the fire was out, and the barn, though blackened, was still standing."
+    },
+    {
+     "t": "p",
+     "html": "The villagers looked at Rusty, and Rusty looked at the ground. \"I am sorry,\" he said. \"I rang the bell for fun, and then nobody believed me when it mattered.\""
+    },
+    {
+     "t": "p",
+     "html": "The oldest villager, who had white hair and kind eyes, put a hand on his head. \"A warning is a promise,\" she said. \"If you cry wolf for fun, nobody will come when the wolf is real.\""
+    },
+    {
+     "t": "p",
+     "html": "From that day on, Rusty became the Keeper of the Bell. He polished it every morning, and he only rang it when there was true danger. And the villagers, who had once shaken their fists at him, now waved to him as they passed."
+    },
+    {
+     "t": "p",
+     "html": "For trust, once broken, can be mended, but only by telling the truth, every single time."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"The Fox and the Village Bell\"><defs><clipPath id=\"cv-the-fox-and-the-village-bell\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-the-fox-and-the-village-bell\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-the-fox-and-the-village-bell)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#F8BBD0\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#EC407A\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#FFF3E0\"/><g clip-path=\"url(#sc-the-fox-and-the-village-bell)\"><circle cx=\"52\" cy=\"48\" r=\"12\" fill=\"#FFD54F\"/><line x1=\"68\" y1=\"48\" x2=\"76\" y2=\"48\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"63\" y1=\"59\" x2=\"69\" y2=\"65\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"64\" x2=\"52\" y2=\"72\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"41\" y1=\"59\" x2=\"35\" y2=\"65\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"48\" x2=\"28\" y2=\"48\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"41\" y1=\"37\" x2=\"35\" y2=\"31\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"32\" x2=\"52\" y2=\"24\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"63\" y1=\"37\" x2=\"69\" y2=\"31\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"22\" y=\"200\" width=\"256\" height=\"40\" fill=\"#A5D6A7\"/><rect x=\"110\" y=\"70\" width=\"80\" height=\"132\" fill=\"#B0BEC5\"/><polygon points=\"104,72 150,40 196,72\" fill=\"#E57373\"/><path d=\"M135 202 L135 132 A15 15 0 0 1 165 132 L165 202 Z\" fill=\"#37474F\"/><path d=\"M138 146 a12 14 0 0 1 24 0 Z\" fill=\"#F9A825\"/><rect x=\"134\" y=\"144\" width=\"32\" height=\"5\" rx=\"2\" fill=\"#E65100\"/><circle cx=\"150\" cy=\"154\" r=\"4\" fill=\"#5D4037\"/><line x1=\"150\" y1=\"158\" x2=\"150\" y2=\"202\" stroke=\"#8D6E63\" stroke-width=\"2\"/><rect x=\"118\" y=\"112\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#E1F5FE\"/><rect x=\"170\" y=\"112\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#E1F5FE\"/><path d=\"M246 200 Q272 196 268 172\" stroke=\"#E65100\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"268\" cy=\"170\" r=\"6\" fill=\"#FFF3E0\"/><ellipse cx=\"225\" cy=\"182\" rx=\"24\" ry=\"28\" fill=\"#F57C00\"/><ellipse cx=\"219\" cy=\"186\" rx=\"11\" ry=\"18\" fill=\"#FFF3E0\"/><circle cx=\"223\" cy=\"148\" r=\"17\" fill=\"#F57C00\"/><polygon points=\"210,138 206,118 222,132\" fill=\"#F57C00\"/><polygon points=\"230,132 238,116 240,138\" fill=\"#F57C00\"/><polygon points=\"212,136 209,124 219,131\" fill=\"#2d3436\"/><circle cx=\"217\" cy=\"146\" r=\"2\" fill=\"#2d3436\"/><circle cx=\"229\" cy=\"146\" r=\"2\" fill=\"#2d3436\"/><ellipse cx=\"223\" cy=\"154\" rx=\"4\" ry=\"3\" fill=\"#2d3436\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#2d3436\">The Fox and</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#2d3436\">the Village Bell</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#C2185B\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#C2185B\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#C2185B\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"82\" y=\"372\" width=\"60\" height=\"26\" rx=\"13\" fill=\"#C2185B\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">STORY</text><rect x=\"150\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#C2185B\" stroke-width=\"1.5\"/><text x=\"191\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#C2185B\">AGES 6-8</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "the-mountain-that-listened",
+   "title": "The Mountain That Listened",
+   "age": "9-11",
+   "type": "story",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "There was a boy called Tam who was angry all the time. He was angry when his porridge was cold. He was angry when his sister borrowed his crayons. He was angry when the rain spoiled his game. He shouted. He kicked stones. He slammed doors."
+    },
+    {
+     "t": "p",
+     "html": "\"Tam, why are you always angry?\" asked his mother."
+    },
+    {
+     "t": "p",
+     "html": "\"Because everything is unfair!\" shouted Tam, and he slammed the door again."
+    },
+    {
+     "t": "p",
+     "html": "One day, an old woman who lived at the top of the lane stopped him. \"I know a place that will listen to you,\" she said. \"Climb the mountain behind the village, and tell it everything that makes you angry. The mountain is very old, and it is a very good listener.\""
+    },
+    {
+     "t": "p",
+     "html": "Tam did not believe her, but he was angry, and angry boys will try anything. So he climbed the mountain, and when he reached the top, he shouted at the rocks and the sky."
+    },
+    {
+     "t": "p",
+     "html": "\"My porridge was cold! My sister took my crayons! The rain spoiled my game! It is all unfair!\""
+    },
+    {
+     "t": "p",
+     "html": "The mountain said nothing. It did not argue. It did not tell him to calm down. It just stood there, big and quiet, and let his words fly away on the wind."
+    },
+    {
+     "t": "p",
+     "html": "Tam shouted until his throat was sore, and then he sat down on a rock, and the quiet settled over him like a blanket. He looked at the village far below, tiny houses and tiny fields, and his anger, which had felt so huge, suddenly felt very small."
+    },
+    {
+     "t": "p",
+     "html": "He climbed back down, and his mother said, \"You look different. What happened up there?\""
+    },
+    {
+     "t": "p",
+     "html": "\"The mountain listened,\" said Tam. \"It did not tell me I was wrong. It just listened.\""
+    },
+    {
+     "t": "p",
+     "html": "After that, Tam tried something new. When his sister borrowed his crayons, he listened to her first, and found out she wanted to draw him a picture. When the rain spoiled his game, he listened to the rain, and found out it sounded like music on the roof."
+    },
+    {
+     "t": "p",
+     "html": "He still got angry sometimes. Everyone does. But now, before he shouted, he took a breath and listened first. And the village, which had once tiptoed around him, began to laugh with him again."
+    },
+    {
+     "t": "p",
+     "html": "For listening is a gift, and the best listeners are the ones who say nothing at all, until the other person has finished."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"The Mountain That Listened\"><defs><clipPath id=\"cv-the-mountain-that-listened\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-the-mountain-that-listened\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-the-mountain-that-listened)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#F8BBD0\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#EC407A\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#E3F2FD\"/><g clip-path=\"url(#sc-the-mountain-that-listened)\"><circle cx=\"246\" cy=\"50\" r=\"13\" fill=\"#FFD54F\"/><line x1=\"263\" y1=\"50\" x2=\"271\" y2=\"50\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"258\" y1=\"62\" x2=\"264\" y2=\"68\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"246\" y1=\"67\" x2=\"246\" y2=\"75\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"234\" y1=\"62\" x2=\"228\" y2=\"68\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"229\" y1=\"50\" x2=\"221\" y2=\"50\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"234\" y1=\"38\" x2=\"228\" y2=\"32\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"246\" y1=\"33\" x2=\"246\" y2=\"25\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"258\" y1=\"38\" x2=\"264\" y2=\"32\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M66 60 q6 -8 12 0 q6 -8 12 0\" stroke=\"#5D4037\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M96 82 q5 -6 10 0 q5 -6 10 0\" stroke=\"#5D4037\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><polygon points=\"30,212 150,58 270,212\" fill=\"#78909C\"/><polygon points=\"150,58 120,100 138,96 150,112 162,96 180,100\" fill=\"#FFFFFF\"/><rect x=\"69\" y=\"193\" width=\"7\" height=\"19\" rx=\"3\" fill=\"#8D6E63\"/><circle cx=\"72\" cy=\"182\" r=\"14\" fill=\"#2E7D32\"/><circle cx=\"61\" cy=\"189\" r=\"10\" fill=\"#66BB6A\"/><circle cx=\"83\" cy=\"189\" r=\"10\" fill=\"#66BB6A\"/><rect x=\"229\" y=\"196\" width=\"6\" height=\"16\" rx=\"3\" fill=\"#8D6E63\"/><circle cx=\"232\" cy=\"186\" r=\"12\" fill=\"#43A047\"/><circle cx=\"223\" cy=\"192\" r=\"9\" fill=\"#66BB6A\"/><circle cx=\"241\" cy=\"192\" r=\"9\" fill=\"#66BB6A\"/><rect x=\"22\" y=\"212\" width=\"256\" height=\"28\" fill=\"#A5D6A7\"/><circle cx=\"150\" cy=\"164\" r=\"7\" fill=\"#FFD9B3\"/><path d=\"M143 164 a7 7 0 0 1 13 0 Z\" fill=\"#3E2723\"/><rect x=\"143\" y=\"172\" width=\"15\" height=\"24\" rx=\"4\" fill=\"#EF5350\"/><rect x=\"143\" y=\"195\" width=\"6\" height=\"17\" rx=\"3\" fill=\"#5D4037\"/><rect x=\"151\" y=\"195\" width=\"6\" height=\"17\" rx=\"3\" fill=\"#5D4037\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">The Mountain</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">That Listened</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#C2185B\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#C2185B\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#C2185B\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"79\" y=\"372\" width=\"60\" height=\"26\" rx=\"13\" fill=\"#C2185B\"/><text x=\"109\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">STORY</text><rect x=\"147\" y=\"372\" width=\"89\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#C2185B\" stroke-width=\"1.5\"/><text x=\"191\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#C2185B\">AGES 9-11</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "three-seeds-and-a-promise",
+   "title": "Three Seeds and a Promise",
+   "age": "9-11",
+   "type": "story",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Once, in a village where the sun shone warm all year, there lived three sisters, Amara, Bibi and little Chanda. Their grandmother, who had the greenest fingers in the whole valley, called them to her one morning and held out her hand."
+    },
+    {
+     "t": "p",
+     "html": "In her palm lay three seeds, small and brown and ordinary looking. \"One for each of you,\" she said. \"Plant them, water them, and never forget them. A seed is a promise. If you keep it, it will keep its promise to you.\""
+    },
+    {
+     "t": "p",
+     "html": "Amara, who was the oldest, planted her seed the very same day. She dug a neat hole in the garden, tucked the seed in, and watered it every single morning. \"Good morning, seed,\" she would say. \"Grow strong.\""
+    },
+    {
+     "t": "p",
+     "html": "Bibi, who was the middle sister, planted her seed too, but she only remembered to water it sometimes, when she was not busy playing or reading. \"I will water it tomorrow,\" she often said."
+    },
+    {
+     "t": "p",
+     "html": "Chanda, who was the youngest, put her seed in her pocket, meaning to plant it after lunch. But after lunch there was a game to play, and after the game there was a story to hear, and by bedtime the seed was still in her pocket. The next day, she put it in a drawer, so she would not lose it. And there it stayed, forgotten, in the dark."
+    },
+    {
+     "t": "p",
+     "html": "Weeks went by. Amara's seed pushed up a green shoot, and the shoot grew taller and taller, until one morning a great yellow sunflower opened its face to the sun. Bibi's seed grew into a small plant, with a few brave leaves and one pale flower. And Chanda's seed was still in the drawer, dry and quiet."
+    },
+    {
+     "t": "p",
+     "html": "When Chanda saw her sisters' flowers, her eyes filled with tears. \"I broke my promise,\" she said. \"My seed will never grow now.\""
+    },
+    {
+     "t": "p",
+     "html": "But Amara put an arm around her. \"A promise kept late is still worth keeping,\" she said. \"Come on. We will help you.\""
+    },
+    {
+     "t": "p",
+     "html": "So the three sisters planted Chanda's seed together, in the sunniest corner of the garden, and they watered it every day, all three of them, taking turns. It grew slowly, much more slowly than Amara's sunflower, but it grew. And when it finally opened, it was a small white flower, the last of the three, and somehow the sweetest of all."
+    },
+    {
+     "t": "p",
+     "html": "Their grandmother looked at the three flowers and smiled. \"You see?\" she said. \"A promise is not broken just because it is late. The garden does not ask when you planted. It only asks if you kept going.\""
+    },
+    {
+     "t": "p",
+     "html": "And Chanda, who had learned the hardest lesson of all, never forgot a seed again."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Three Seeds and a Promise\"><defs><clipPath id=\"cv-three-seeds-and-a-promise\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-three-seeds-and-a-promise\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-three-seeds-and-a-promise)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#F8BBD0\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#EC407A\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#FFF8E1\"/><g clip-path=\"url(#sc-three-seeds-and-a-promise)\"><circle cx=\"242\" cy=\"48\" r=\"12\" fill=\"#FFD54F\"/><line x1=\"258\" y1=\"48\" x2=\"266\" y2=\"48\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"253\" y1=\"59\" x2=\"259\" y2=\"65\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"242\" y1=\"64\" x2=\"242\" y2=\"72\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"231\" y1=\"59\" x2=\"225\" y2=\"65\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"226\" y1=\"48\" x2=\"218\" y2=\"48\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"231\" y1=\"37\" x2=\"225\" y2=\"31\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"242\" y1=\"32\" x2=\"242\" y2=\"24\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"253\" y1=\"37\" x2=\"259\" y2=\"31\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><ellipse cx=\"150\" cy=\"214\" rx=\"122\" ry=\"18\" fill=\"#8D6E63\"/><line x1=\"88\" y1=\"206\" x2=\"88\" y2=\"116\" stroke=\"#2E7D32\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M88 178 q-16 -4 -20 10 q12 8 20 -10 Z\" fill=\"#43A047\"/><circle cx=\"113\" cy=\"92\" r=\"12\" fill=\"#FFD54F\"/><circle cx=\"106\" cy=\"110\" r=\"12\" fill=\"#FFD54F\"/><circle cx=\"88\" cy=\"117\" r=\"12\" fill=\"#FFD54F\"/><circle cx=\"70\" cy=\"110\" r=\"12\" fill=\"#FFD54F\"/><circle cx=\"63\" cy=\"92\" r=\"12\" fill=\"#FFD54F\"/><circle cx=\"70\" cy=\"74\" r=\"12\" fill=\"#FFD54F\"/><circle cx=\"88\" cy=\"67\" r=\"12\" fill=\"#FFD54F\"/><circle cx=\"106\" cy=\"74\" r=\"12\" fill=\"#FFD54F\"/><circle cx=\"88\" cy=\"92\" r=\"15\" fill=\"#8D6E63\"/><line x1=\"150\" y1=\"206\" x2=\"150\" y2=\"142\" stroke=\"#2E7D32\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M150 178 q-16 -4 -20 10 q12 8 20 -10 Z\" fill=\"#43A047\"/><circle cx=\"171\" cy=\"122\" r=\"10\" fill=\"#FFD54F\"/><circle cx=\"165\" cy=\"137\" r=\"10\" fill=\"#FFD54F\"/><circle cx=\"150\" cy=\"143\" r=\"10\" fill=\"#FFD54F\"/><circle cx=\"135\" cy=\"137\" r=\"10\" fill=\"#FFD54F\"/><circle cx=\"129\" cy=\"122\" r=\"10\" fill=\"#FFD54F\"/><circle cx=\"135\" cy=\"107\" r=\"10\" fill=\"#FFD54F\"/><circle cx=\"150\" cy=\"101\" r=\"10\" fill=\"#FFD54F\"/><circle cx=\"165\" cy=\"107\" r=\"10\" fill=\"#FFD54F\"/><circle cx=\"150\" cy=\"122\" r=\"12\" fill=\"#8D6E63\"/><line x1=\"212\" y1=\"206\" x2=\"212\" y2=\"162\" stroke=\"#2E7D32\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M212 178 q-16 -4 -20 10 q12 8 20 -10 Z\" fill=\"#43A047\"/><circle cx=\"229\" cy=\"146\" r=\"8\" fill=\"#FFFFFF\"/><circle cx=\"224\" cy=\"158\" r=\"8\" fill=\"#FFFFFF\"/><circle cx=\"212\" cy=\"163\" r=\"8\" fill=\"#FFFFFF\"/><circle cx=\"200\" cy=\"158\" r=\"8\" fill=\"#FFFFFF\"/><circle cx=\"195\" cy=\"146\" r=\"8\" fill=\"#FFFFFF\"/><circle cx=\"200\" cy=\"134\" r=\"8\" fill=\"#FFFFFF\"/><circle cx=\"212\" cy=\"129\" r=\"8\" fill=\"#FFFFFF\"/><circle cx=\"224\" cy=\"134\" r=\"8\" fill=\"#FFFFFF\"/><circle cx=\"212\" cy=\"146\" r=\"10\" fill=\"#FFD54F\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Three Seeds</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">and a Promise</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#C2185B\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#C2185B\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#C2185B\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"79\" y=\"372\" width=\"60\" height=\"26\" rx=\"13\" fill=\"#C2185B\"/><text x=\"109\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">STORY</text><rect x=\"147\" y=\"372\" width=\"89\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#C2185B\" stroke-width=\"1.5\"/><text x=\"191\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#C2185B\">AGES 9-11</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "the-last-firefly-keeper",
+   "title": "The Last Firefly Keeper",
+   "age": "12+",
+   "type": "story",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "In a valley between two hills, where the nights were once bright with fireflies, there lived a girl called Lila. When she was small, the summer nights had sparkled like the sky had fallen to earth. But year by year, the lights had faded. The meadows were mown too short. The flowers were pulled up. The night sky was filled with the glare of new lamps. And one summer, there was only one jar of fireflies left in the whole valley, and Lila was their keeper."
+    },
+    {
+     "t": "p",
+     "html": "She kept them in a glass jar with holes in the lid, and she fed them with drops of honey water. Every evening, she carried them to the old meadow and let them out to fly. Every morning, she counted them back in, one by one, to make sure none was lost."
+    },
+    {
+     "t": "p",
+     "html": "\"Why do you bother?\" asked the other children. \"They are only bugs. They will all be gone soon anyway.\""
+    },
+    {
+     "t": "p",
+     "html": "\"They are not only bugs,\" said Lila. \"They are the lights of the valley. And if we lose the last light, we will forget that the dark was ever beautiful.\""
+    },
+    {
+     "t": "p",
+     "html": "So Lila did something no one else had thought to do. She planted flowers, hundreds of them, along every path and fence in the valley. Moonflowers that opened at dusk. Lavender that smelled sweet in the evening air. Clover that covered the meadows like a soft green blanket."
+    },
+    {
+     "t": "p",
+     "html": "She asked the farmers to leave the edges of their fields wild. She asked the village to turn off the brightest lamps after dark. And she waited."
+    },
+    {
+     "t": "p",
+     "html": "At first, nothing happened. Then, one evening, a single firefly came from over the hill, drawn by the smell of the lavender. Then another. Then ten. Then a hundred."
+    },
+    {
+     "t": "p",
+     "html": "By the longest night of the year, the whole valley glowed. The meadows shimmered. The hedges twinkled. The children ran out in their nightclothes and laughed, catching the light in their hands and letting it go again."
+    },
+    {
+     "t": "p",
+     "html": "And Lila, standing in the middle of the meadow with her empty jar, smiled. She had kept the last light safe, and the last light had brought all the others home."
+    },
+    {
+     "t": "p",
+     "html": "Care for small lights, and they will grow. That is true of fireflies, and it is true of kindness too."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"The Last Firefly Keeper\"><defs><clipPath id=\"cv-the-last-firefly-keeper\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-the-last-firefly-keeper\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-the-last-firefly-keeper)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#F8BBD0\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#EC407A\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#263238\"/><g clip-path=\"url(#sc-the-last-firefly-keeper)\"><polygon points=\"58.0,43.0 60.4,48.7 66.6,49.2 61.9,53.3 63.3,59.3 58.0,56.0 52.7,59.3 54.1,53.3 49.4,49.2 55.6,48.7\" fill=\"#FFF8E1\"/><polygon points=\"238.0,36.0 240.1,41.1 245.6,41.5 241.4,45.1 242.7,50.5 238.0,47.6 233.3,50.5 234.6,45.1 230.4,41.5 235.9,41.1\" fill=\"#FFE082\"/><polygon points=\"96.0,82.0 97.6,85.8 101.7,86.1 98.6,88.8 99.5,92.9 96.0,90.7 92.5,92.9 93.4,88.8 90.3,86.1 94.4,85.8\" fill=\"#FFF8E1\"/><path d=\"M206 77 Q209 81 213 84 Q209 87 206 91 Q203 87 199 84 Q203 81 206 77 Z\" fill=\"#FFE082\"/><path d=\"M70 134 Q73 137 76 140 Q73 143 70 146 Q67 143 64 140 Q67 137 70 134 Z\" fill=\"#FFF8E1\"/><path d=\"M22 240 L22 232 Q 90 200 150 220 T 278 214 L278 240 Z\" fill=\"#37474F\"/><path d=\"M22 240 L22 246 Q 110 218 190 236 T 278 230 L278 240 Z\" fill=\"#455A64\"/><circle cx=\"60\" cy=\"196\" r=\"3\" fill=\"#F48FB1\"/><circle cx=\"238\" cy=\"200\" r=\"3\" fill=\"#CE93D8\"/><circle cx=\"96\" cy=\"204\" r=\"3\" fill=\"#FFF176\"/><rect x=\"120\" y=\"118\" width=\"60\" height=\"82\" rx=\"10\" fill=\"rgba(255,255,255,0.16)\" stroke=\"#ECEFF1\" stroke-width=\"2\"/><rect x=\"124\" y=\"108\" width=\"52\" height=\"12\" rx=\"4\" fill=\"#B0BEC5\"/><circle cx=\"140\" cy=\"150\" r=\"5\" fill=\"#FFEB3B\"/><circle cx=\"162\" cy=\"138\" r=\"4\" fill=\"#FFEB3B\"/><circle cx=\"150\" cy=\"172\" r=\"5\" fill=\"#FFEB3B\"/><circle cx=\"138\" cy=\"186\" r=\"4\" fill=\"#FFEB3B\"/><circle cx=\"164\" cy=\"186\" r=\"4\" fill=\"#FFEB3B\"/><circle cx=\"140\" cy=\"150\" r=\"9\" fill=\"#FFEB3B\" opacity=\"0.25\"/><circle cx=\"150\" cy=\"172\" r=\"9\" fill=\"#FFEB3B\" opacity=\"0.25\"/><circle cx=\"100\" cy=\"96\" r=\"4\" fill=\"#FFEB3B\"/><circle cx=\"200\" cy=\"110\" r=\"4\" fill=\"#FFEB3B\"/><circle cx=\"216\" cy=\"150\" r=\"3.5\" fill=\"#FFEB3B\"/><circle cx=\"84\" cy=\"160\" r=\"3.5\" fill=\"#FFEB3B\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">The Last</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Firefly Keeper</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#C2185B\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#C2185B\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#C2185B\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"82\" y=\"372\" width=\"60\" height=\"26\" rx=\"13\" fill=\"#C2185B\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">STORY</text><rect x=\"150\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#C2185B\" stroke-width=\"1.5\"/><text x=\"191\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#C2185B\">AGES 12+</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "when-the-stars-came-down",
+   "title": "When the Stars Came Down",
+   "age": "12+",
+   "type": "story",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "One night, in a village where the children always went to bed on time, something very strange happened. The stars fell out of the sky."
+    },
+    {
+     "t": "p",
+     "html": "It began with one small star, which dropped with a soft plop into the baker's garden. Then another fell onto the school roof. Then another, and another, until the village square was full of fallen stars, lying in the grass like tired little lanterns, their light dim and fading."
+    },
+    {
+     "t": "p",
+     "html": "\"The stars are sick,\" whispered the baker, for stars that fall from the sky are always sick."
+    },
+    {
+     "t": "p",
+     "html": "The children of the village, who had been woken by the strange light, came out in their nightclothes. They gathered the stars gently, one by one, into baskets lined with soft cloth, and carried them up the hill to the old observatory, where the roof opened to the sky."
+    },
+    {
+     "t": "p",
+     "html": "\"What do stars need when they are tired?\" asked the youngest child."
+    },
+    {
+     "t": "p",
+     "html": "\"Rest,\" said the oldest child. \"And songs. And stories.\""
+    },
+    {
+     "t": "p",
+     "html": "So the children sang to the stars, all the songs they knew, lullabies and nursery rhymes and the songs their grandmothers had sung to them. They polished the dim stars with soft cloths. They told them stories about the village, about the river and the garden and the little dog who chased his tail."
+    },
+    {
+     "t": "p",
+     "html": "All night they worked, and slowly, very slowly, the stars began to glow again. First one, then ten, then all of them, until the observatory was brighter than the moon."
+    },
+    {
+     "t": "p",
+     "html": "At dawn, the stars rose up, one by one, and floated back into the sky, where they belonged. But before they left, each star did something kind. It left a tiny spark of light in the pocket of every child who had helped."
+    },
+    {
+     "t": "p",
+     "html": "The children carried those sparks home, and they kept them all their lives. Whenever they felt sad or afraid, they put a hand in their pocket, and the little spark glowed warm."
+    },
+    {
+     "t": "p",
+     "html": "And that is how the village learned that kindness lifts everyone, even the stars. When you help someone who has fallen, you do not lose your own light. You gain a little more of it."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"When the Stars Came Down\"><defs><clipPath id=\"cv-when-the-stars-came-down\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-when-the-stars-came-down\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-when-the-stars-came-down)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#F8BBD0\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#EC407A\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#37474F\"/><g clip-path=\"url(#sc-when-the-stars-came-down)\"><circle cx=\"240\" cy=\"52\" r=\"18\" fill=\"#FFF8E1\"/><circle cx=\"233\" cy=\"46\" r=\"15\" fill=\"#37474F\"/><polygon points=\"80.0,134.0 83.7,142.9 93.3,143.7 86.0,149.9 88.2,159.3 80.0,154.3 71.8,159.3 74.0,149.9 66.7,143.7 76.3,142.9\" fill=\"#FFD54F\"/><polygon points=\"180.0,126.0 183.2,133.6 191.4,134.3 185.1,139.7 187.1,147.7 180.0,143.4 172.9,147.7 174.9,139.7 168.6,134.3 176.8,133.6\" fill=\"#FFE082\"/><polygon points=\"248.0,148.0 250.6,154.4 257.5,154.9 252.3,159.4 253.9,166.1 248.0,162.5 242.1,166.1 243.7,159.4 238.5,154.9 245.4,154.4\" fill=\"#FFD54F\"/><path d=\"M120 83 Q123 87 127 90 Q123 93 120 97 Q117 93 113 90 Q117 87 120 83 Z\" fill=\"#FFF8E1\"/><path d=\"M210 74 Q213 77 216 80 Q213 83 210 86 Q207 83 204 80 Q207 77 210 74 Z\" fill=\"#FFE082\"/><polygon points=\"30,212 80,158 130,212\" fill=\"#263238\"/><polygon points=\"118,212 180,148 242,212\" fill=\"#263238\"/><polygon points=\"208,212 250,168 278,212\" fill=\"#263238\"/><polygon points=\"128,206 172,206 164,224 136,224\" fill=\"#A1887F\"/><polygon points=\"150.0,183.0 152.4,188.7 158.6,189.2 153.9,193.3 155.3,199.3 150.0,196.1 144.7,199.3 146.1,193.3 141.4,189.2 147.6,188.7\" fill=\"#FFD54F\"/><circle cx=\"104\" cy=\"167\" r=\"6\" fill=\"#FFD9B3\"/><path d=\"M98 167 a6 6 0 0 1 12 0 Z\" fill=\"#4E342E\"/><rect x=\"97\" y=\"175\" width=\"14\" height=\"22\" rx=\"4\" fill=\"#F48FB1\"/><rect x=\"98\" y=\"196\" width=\"5\" height=\"16\" rx=\"3\" fill=\"#5D4037\"/><rect x=\"105\" y=\"196\" width=\"5\" height=\"16\" rx=\"3\" fill=\"#5D4037\"/><line x1=\"118\" y1=\"182\" x2=\"136\" y2=\"164\" stroke=\"#FFD9B3\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">When the Stars</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Came Down</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#C2185B\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#C2185B\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#C2185B\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"82\" y=\"372\" width=\"60\" height=\"26\" rx=\"13\" fill=\"#C2185B\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">STORY</text><rect x=\"150\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#C2185B\" stroke-width=\"1.5\"/><text x=\"191\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#C2185B\">AGES 12+</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  }
+ ]
+}

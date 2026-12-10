@@ -1,0 +1,218 @@
+{
+ "id": "critical",
+ "title": "Critical Thinking",
+ "subtitle": "Ask big questions and think carefully about the world around us.",
+ "color": "#FFE0B2",
+ "items": [
+  {
+   "id": "lie-truth-and-opinion",
+   "title": "Lie, Truth and Opinion",
+   "age": "6-8",
+   "type": "lesson",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Some words sound the same but mean very different things. Truth, lie and opinion are three of them. Once you know how to tell them apart, you can think clearly about anything anyone tells you."
+    },
+    {
+     "t": "p",
+     "html": "<b>Truth.</b> A truth is something someone says that matches the real world when we check it. Cats have four legs. Go and look at a cat. Yes, four legs. That matches the real world, so it is true."
+    },
+    {
+     "t": "p",
+     "html": "<b>Lie.</b> A lie, or a false statement, is something someone says that does not match the real world when we check it. Cats have ten legs. Go and look at a cat. No, no ten legs. That does not match, so it is false."
+    },
+    {
+     "t": "p",
+     "html": "<b>Opinion.</b> An opinion is something we say that we cannot check yet. It might be a feeling, or it might be about something that has not happened. Chocolate ice cream is the best flavour. That is just how someone feels. Our team will win tomorrow's game. The game has not happened yet, so nobody can check it."
+    },
+    {
+     "t": "p",
+     "html": "Here is a big idea. Just because a grown up, a teacher or someone famous says something, that does not make it true all by itself. Always ask, does this match the real world? That is how we check, not just who said it."
+    },
+    {
+     "t": "p",
+     "html": "One more surprise. Being true and being kind are two different things. A sentence can be true and still be about something sad. And someone can say something false while still trying to be nice. Truth only tells us if words match the world. It does not tell us if something is good or kind. That is a different question, and it matters too. We need both, honesty and kindness."
+    },
+    {
+     "t": "try",
+     "text": "Read each sentence and decide, truth, lie or opinion? A week has seven days. (True, check a calendar.) Fish can fly like birds. (False, fish swim.) Puppies are the cutest animals. (Opinion, cuteness is a feeling.) It will be sunny tomorrow. (Opinion, tomorrow has not happened yet.)"
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Lie, Truth and Opinion\"><defs><clipPath id=\"cv-lie-truth-and-opinion\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-lie-truth-and-opinion\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-lie-truth-and-opinion)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FFE0B2\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#E8A87C\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#FFF8E1\"/><g clip-path=\"url(#sc-lie-truth-and-opinion)\"><circle cx=\"58\" cy=\"52\" r=\"13\" fill=\"#FFD54F\"/><line x1=\"75\" y1=\"52\" x2=\"83\" y2=\"52\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"64\" x2=\"76\" y2=\"70\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"58\" y1=\"69\" x2=\"58\" y2=\"77\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"64\" x2=\"40\" y2=\"70\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"41\" y1=\"52\" x2=\"33\" y2=\"52\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"40\" x2=\"40\" y2=\"34\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"58\" y1=\"35\" x2=\"58\" y2=\"27\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"40\" x2=\"76\" y2=\"34\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M238 49 Q241 55 247 58 Q241 61 238 67 Q235 61 229 58 Q235 55 238 49 Z\" fill=\"#FFB300\"/><path d=\"M232 86 Q235 89 238 92 Q235 95 232 98 Q229 95 226 92 Q229 89 232 86 Z\" fill=\"#FFB300\"/><circle cx=\"150\" cy=\"118\" r=\"60\" fill=\"rgba(255,255,255,0.4)\" stroke=\"#007C91\" stroke-width=\"10\"/><line x1=\"194\" y1=\"162\" x2=\"230\" y2=\"198\" stroke=\"#007C91\" stroke-width=\"12\" stroke-linecap=\"round\"/><polygon points=\"128,94 140,66 152,92\" fill=\"#FF8A65\"/><polygon points=\"148,92 160,66 172,94\" fill=\"#FF8A65\"/><circle cx=\"150\" cy=\"118\" r=\"32\" fill=\"#FF8A65\"/><circle cx=\"138\" cy=\"112\" r=\"3\" fill=\"#2d3436\"/><circle cx=\"162\" cy=\"112\" r=\"3\" fill=\"#2d3436\"/><polygon points=\"146,124 154,124 150,129\" fill=\"#C2185B\"/><path d=\"M150 129 q0 5 -5 5 M150 129 q0 5 5 5\" stroke=\"#C2185B\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"118\" x2=\"102\" y2=\"114\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"124\" x2=\"102\" y2=\"128\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"118\" x2=\"198\" y2=\"114\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"124\" x2=\"198\" y2=\"128\" stroke=\"#E65100\" stroke-width=\"2\" stroke-linecap=\"round\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Lie, Truth</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">and Opinion</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#C2410C\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#C2410C\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#C2410C\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"79\" y=\"372\" width=\"67\" height=\"26\" rx=\"13\" fill=\"#C2410C\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">LESSON</text><rect x=\"154\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#C2410C\" stroke-width=\"1.5\"/><text x=\"195\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#C2410C\">AGES 6-8</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "why-do-rules-exist",
+   "title": "Why Do Rules Exist?",
+   "age": "6-8",
+   "type": "lesson",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Rules are like the lines on a football pitch. They do not stop the game. They make the game work."
+    },
+    {
+     "t": "p",
+     "html": "Think of the rule to look both ways before you cross the road. That rule keeps you safe. Think of the rule to take turns on the swings. That rule keeps things fair, so everyone gets a go."
+    },
+    {
+     "t": "p",
+     "html": "Imagine a classroom with no rules at all. Everyone talks at once. Nobody can hear the teacher. Books go missing. Games fall apart because nobody agrees how to play. Rules hold the whole day together."
+    },
+    {
+     "t": "p",
+     "html": "Some rules keep us safe. Some rules keep things fair. And some rules help us live well together, like saying please and thank you, or putting your rubbish in the bin."
+    },
+    {
+     "t": "p",
+     "html": "Rules are not always perfect. Sometimes a rule is old or unfair, and then it is good to ask why it exists. Grown ups can change rules, and children can ask questions about them. A good rule is one you can explain."
+    },
+    {
+     "t": "try",
+     "text": "Pick one rule at home or at school. Ask yourself, what would happen if this rule went away? If the answer is that someone could get hurt or be treated unfairly, that rule is doing a good job."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Why Do Rules Exist?\"><defs><clipPath id=\"cv-why-do-rules-exist\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-why-do-rules-exist\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-why-do-rules-exist)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FFE0B2\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#E8A87C\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#E8F5E9\"/><g clip-path=\"url(#sc-why-do-rules-exist)\"><circle cx=\"244\" cy=\"44\" r=\"12\" fill=\"#FFD54F\"/><line x1=\"260\" y1=\"44\" x2=\"268\" y2=\"44\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"255\" y1=\"55\" x2=\"261\" y2=\"61\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"244\" y1=\"60\" x2=\"244\" y2=\"68\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"233\" y1=\"55\" x2=\"227\" y2=\"61\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"44\" x2=\"220\" y2=\"44\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"233\" y1=\"33\" x2=\"227\" y2=\"27\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"244\" y1=\"28\" x2=\"244\" y2=\"20\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"255\" y1=\"33\" x2=\"261\" y2=\"27\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"44\" y=\"64\" width=\"212\" height=\"132\" rx=\"10\" fill=\"#66BB6A\"/><rect x=\"64\" y=\"84\" width=\"172\" height=\"92\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.5\"/><line x1=\"150\" y1=\"84\" x2=\"150\" y2=\"176\" stroke=\"#FFFFFF\" stroke-width=\"2.5\"/><circle cx=\"150\" cy=\"130\" r=\"18\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.5\"/><rect x=\"44\" y=\"108\" width=\"14\" height=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.5\"/><rect x=\"242\" y=\"108\" width=\"14\" height=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.5\"/><line x1=\"52\" y1=\"64\" x2=\"52\" y2=\"46\" stroke=\"#FFFFFF\" stroke-width=\"2.5\"/><polygon points=\"52,46 52,58 64,52\" fill=\"#EF5350\"/><line x1=\"248\" y1=\"64\" x2=\"248\" y2=\"46\" stroke=\"#FFFFFF\" stroke-width=\"2.5\"/><polygon points=\"248,46 248,58 236,52\" fill=\"#EF5350\"/><circle cx=\"205\" cy=\"152\" r=\"12\" fill=\"#FFFFFF\"/><polygon points=\"205,146 211,150 209,157 201,157 199,150\" fill=\"#2d3436\"/><circle cx=\"196\" cy=\"148\" r=\"1.6\" fill=\"#2d3436\"/><circle cx=\"213\" cy=\"144\" r=\"1.6\" fill=\"#2d3436\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Why Do</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Rules Exist?</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#C2410C\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#C2410C\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#C2410C\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"79\" y=\"372\" width=\"67\" height=\"26\" rx=\"13\" fill=\"#C2410C\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">LESSON</text><rect x=\"154\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#C2410C\" stroke-width=\"1.5\"/><text x=\"195\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#C2410C\">AGES 6-8</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "can-one-person-change-a-whole-group",
+   "title": "Can One Person Change a Whole Group?",
+   "age": "9-11",
+   "type": "lesson",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Yes, and it happens more often than you think. A group is just people, and people watch each other."
+    },
+    {
+     "t": "p",
+     "html": "Imagine a playground where everyone drops their sweet wrappers on the ground. One child picks up a wrapper and puts it in the bin. Another child sees it and does the same. By the end of the week, the playground is clean. One person started it."
+    },
+    {
+     "t": "p",
+     "html": "Or imagine a class where everyone is laughing at one child. One child says, \"That is not fair. Stop.\" It is hard to be the first voice. But once one person speaks, others often find their courage too."
+    },
+    {
+     "t": "p",
+     "html": "One person can also change a group in a bad way, by starting a mean joke or breaking a rule. So the power goes both ways. That is why it matters what you choose to start."
+    },
+    {
+     "t": "p",
+     "html": "You do not need to be the loudest or the oldest. You just need to do the right thing where people can see it. Good actions are catching, just like yawns."
+    },
+    {
+     "t": "try",
+     "text": "Do one kind thing today where others can see it. Hold a door, share your crayons, pick up litter. Then watch what happens next."
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Can One Person Change a Whole Group?\"><defs><clipPath id=\"cv-can-one-person-change-a-whole-group\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-can-one-person-change-a-whole-group\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-can-one-person-change-a-whole-group)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FFE0B2\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#E8A87C\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#FFF3E0\"/><g clip-path=\"url(#sc-can-one-person-change-a-whole-group)\"><circle cx=\"56\" cy=\"50\" r=\"14\" fill=\"#FFD54F\"/><line x1=\"74\" y1=\"50\" x2=\"82\" y2=\"50\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"69\" y1=\"63\" x2=\"74\" y2=\"68\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"68\" x2=\"56\" y2=\"76\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"43\" y1=\"63\" x2=\"38\" y2=\"68\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"38\" y1=\"50\" x2=\"30\" y2=\"50\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"43\" y1=\"37\" x2=\"38\" y2=\"32\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"32\" x2=\"56\" y2=\"24\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"69\" y1=\"37\" x2=\"74\" y2=\"32\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"22\" y=\"196\" width=\"256\" height=\"44\" fill=\"#81C784\"/><line x1=\"60\" y1=\"196\" x2=\"60\" y2=\"172\" stroke=\"#2E7D32\" stroke-width=\"4\" stroke-linecap=\"round\"/><ellipse cx=\"52\" cy=\"172\" rx=\"9\" ry=\"5\" fill=\"#43A047\" transform=\"rotate(-30 52 172)\"/><ellipse cx=\"68\" cy=\"170\" rx=\"9\" ry=\"5\" fill=\"#43A047\" transform=\"rotate(30 68 170)\"/><line x1=\"95\" y1=\"196\" x2=\"95\" y2=\"176\" stroke=\"#2E7D32\" stroke-width=\"4\" stroke-linecap=\"round\"/><ellipse cx=\"87\" cy=\"176\" rx=\"8\" ry=\"4.5\" fill=\"#43A047\" transform=\"rotate(-30 87 176)\"/><ellipse cx=\"103\" cy=\"174\" rx=\"8\" ry=\"4.5\" fill=\"#43A047\" transform=\"rotate(30 103 174)\"/><line x1=\"205\" y1=\"196\" x2=\"205\" y2=\"176\" stroke=\"#2E7D32\" stroke-width=\"4\" stroke-linecap=\"round\"/><ellipse cx=\"197\" cy=\"176\" rx=\"8\" ry=\"4.5\" fill=\"#43A047\" transform=\"rotate(-30 197 176)\"/><ellipse cx=\"213\" cy=\"174\" rx=\"8\" ry=\"4.5\" fill=\"#43A047\" transform=\"rotate(30 213 174)\"/><line x1=\"240\" y1=\"196\" x2=\"240\" y2=\"172\" stroke=\"#2E7D32\" stroke-width=\"4\" stroke-linecap=\"round\"/><ellipse cx=\"232\" cy=\"172\" rx=\"9\" ry=\"5\" fill=\"#43A047\" transform=\"rotate(-30 232 172)\"/><ellipse cx=\"248\" cy=\"170\" rx=\"9\" ry=\"5\" fill=\"#43A047\" transform=\"rotate(30 248 170)\"/><line x1=\"150\" y1=\"196\" x2=\"150\" y2=\"102\" stroke=\"#2E7D32\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M150 160 q-22 -4 -28 12 q16 10 28 -12 Z\" fill=\"#43A047\"/><path d=\"M150 146 q22 -4 28 12 q-16 10 -28 -12 Z\" fill=\"#66BB6A\"/><circle cx=\"176\" cy=\"82\" r=\"13\" fill=\"#FFD54F\"/><circle cx=\"168\" cy=\"100\" r=\"13\" fill=\"#FFD54F\"/><circle cx=\"150\" cy=\"108\" r=\"13\" fill=\"#FFD54F\"/><circle cx=\"132\" cy=\"100\" r=\"13\" fill=\"#FFD54F\"/><circle cx=\"124\" cy=\"82\" r=\"13\" fill=\"#FFD54F\"/><circle cx=\"132\" cy=\"64\" r=\"13\" fill=\"#FFD54F\"/><circle cx=\"150\" cy=\"56\" r=\"13\" fill=\"#FFD54F\"/><circle cx=\"168\" cy=\"64\" r=\"13\" fill=\"#FFD54F\"/><circle cx=\"150\" cy=\"82\" r=\"17\" fill=\"#8D6E63\"/><circle cx=\"144\" cy=\"78\" r=\"2\" fill=\"#5D4037\"/><circle cx=\"156\" cy=\"78\" r=\"2\" fill=\"#5D4037\"/><circle cx=\"144\" cy=\"88\" r=\"2\" fill=\"#5D4037\"/><circle cx=\"156\" cy=\"88\" r=\"2\" fill=\"#5D4037\"/></g></g><text x=\"157\" y=\"270\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Can One Person</text><text x=\"157\" y=\"296\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Change a Whole</text><text x=\"157\" y=\"322\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Group?</text><line x1=\"128\" y1=\"339\" x2=\"144\" y2=\"339\" stroke=\"#C2410C\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"339\" r=\"3.5\" fill=\"#C2410C\"/><line x1=\"170\" y1=\"339\" x2=\"186\" y2=\"339\" stroke=\"#C2410C\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"75\" y=\"372\" width=\"67\" height=\"26\" rx=\"13\" fill=\"#C2410C\"/><text x=\"109\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">LESSON</text><rect x=\"150\" y=\"372\" width=\"89\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#C2410C\" stroke-width=\"1.5\"/><text x=\"195\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#C2410C\">AGES 9-11</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "what-makes-a-decision-wise",
+   "title": "What Makes a Decision Wise?",
+   "age": "9-11",
+   "type": "lesson",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "A wise decision is not the quickest one. It is the one you still feel good about tomorrow."
+    },
+    {
+     "t": "p",
+     "html": "Suppose you get some pocket money. You could spend it all at once on sweets, or save a little for a toy you really want. The sweets feel good now. The toy feels good for a long time. A wise choice thinks about what happens next."
+    },
+    {
+     "t": "p",
+     "html": "Suppose a friend tells you a secret and asks you to keep it, then another friend asks you to tell. A wise choice asks, who could this hurt? A promise is a small thing to break and a big thing to keep."
+    },
+    {
+     "t": "p",
+     "html": "Wise people do three things before they decide. They stop and take a breath. They think about what happens next. And they ask someone they trust."
+    },
+    {
+     "t": "p",
+     "html": "You will still make mistakes sometimes. Everyone does. A mistake is not the end of the world. It is how you learn to choose better next time."
+    },
+    {
+     "t": "try",
+     "text": "The next time you have to choose, ask three questions. What happens next? Who does it help? How will I feel tomorrow?"
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"What Makes a Decision Wise?\"><defs><clipPath id=\"cv-what-makes-a-decision-wise\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-what-makes-a-decision-wise\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-what-makes-a-decision-wise)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FFE0B2\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#E8A87C\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#E3F2FD\"/><g clip-path=\"url(#sc-what-makes-a-decision-wise)\"><path d=\"M22 240 L22 222 Q 90 190 150 210 T 278 204 L278 240 Z\" fill=\"#A5D6A7\"/><path d=\"M22 240 L22 236 Q 110 208 190 226 T 278 220 L278 240 Z\" fill=\"#81C784\"/><path d=\"M150 240 C140 212 112 202 84 198\" stroke=\"#D7CCC8\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M150 240 C160 212 188 202 216 198\" stroke=\"#D7CCC8\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M150 240 C140 212 112 202 84 198\" stroke=\"#FFFFFF\" stroke-width=\"2.5\" fill=\"none\" stroke-dasharray=\"8 8\"/><path d=\"M150 240 C160 212 188 202 216 198\" stroke=\"#FFFFFF\" stroke-width=\"2.5\" fill=\"none\" stroke-dasharray=\"8 8\"/><rect x=\"54\" y=\"179\" width=\"8\" height=\"23\" rx=\"4\" fill=\"#8D6E63\"/><circle cx=\"58\" cy=\"165\" r=\"18\" fill=\"#43A047\"/><circle cx=\"44\" cy=\"173\" r=\"12\" fill=\"#66BB6A\"/><circle cx=\"72\" cy=\"173\" r=\"12\" fill=\"#66BB6A\"/><rect x=\"238\" y=\"181\" width=\"7\" height=\"21\" rx=\"4\" fill=\"#8D6E63\"/><circle cx=\"242\" cy=\"169\" r=\"16\" fill=\"#66BB6A\"/><circle cx=\"230\" cy=\"177\" r=\"11\" fill=\"#66BB6A\"/><circle cx=\"254\" cy=\"177\" r=\"11\" fill=\"#66BB6A\"/><rect x=\"147\" y=\"118\" width=\"6\" height=\"78\" fill=\"#8D6E63\"/><polygon points=\"147,118 100,118 100,132 147,132\" fill=\"#007C91\"/><polygon points=\"100,112 100,138 84,125\" fill=\"#007C91\"/><polygon points=\"153,140 200,140 200,154 153,154\" fill=\"#E65100\"/><polygon points=\"200,134 200,160 216,147\" fill=\"#E65100\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#2d3436\">What Makes</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#2d3436\">a Decision Wise?</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#C2410C\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#C2410C\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#C2410C\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"75\" y=\"372\" width=\"67\" height=\"26\" rx=\"13\" fill=\"#C2410C\"/><text x=\"109\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">LESSON</text><rect x=\"150\" y=\"372\" width=\"89\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#C2410C\" stroke-width=\"1.5\"/><text x=\"195\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#C2410C\">AGES 9-11</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "how-do-we-really-know-things",
+   "title": "How Do We Really Know Things?",
+   "age": "12+",
+   "type": "lesson",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Every single thing you believe came from somewhere. Let us become knowledge detectives and find out where."
+    },
+    {
+     "t": "p",
+     "html": "<b>1. Observation.</b> You notice something with your senses, seeing, hearing, smelling, touching or tasting, without it happening to you. You look out of the window and see that it is raining. You did not feel the rain. You just watched it."
+    },
+    {
+     "t": "p",
+     "html": "<b>2. Experience and experiments.</b> This is when something happens to you, or because of you. You run outside and the rain gets you wet. Or you put an ice cube in the sun to test if it melts, and you watch it happen with your own hands."
+    },
+    {
+     "t": "p",
+     "html": "<b>3. Collective accounts.</b> We learn from other people's observations and experiences, through books, news, history or someone telling us a story. You were not alive when dinosaurs walked the Earth, but a book tells you what scientists found by digging up bones. That is real knowledge, but always ask who wrote it, and how did they find out?"
+    },
+    {
+     "t": "p",
+     "html": "<b>4. Logical inference.</b> Sometimes we cannot see or test something, so we think it through. Detectives do this all the time. <b>Induction</b> means spotting a pattern. Every marble you pulled from the bag was red, so the next one is probably red too. <b>Deduction</b> means following a rule. All birds have feathers. A robin is a bird. So a robin has feathers. <b>Abduction</b> means the best guess. You see muddy paw prints from the door to the kitchen, so you guess your dog got outside and came back in. It is probably right, but maybe someone tracked the mud in."
+    },
+    {
+     "t": "p",
+     "html": "Careful, detective. A thought can follow all the rules and still be wrong. All metal sinks in water. This spoon is metal. So this spoon sinks. The thinking is neat, but the first idea is wrong, because some metal boats float. So always check two things. Is the starting idea true? And does the thinking make sense?"
+    },
+    {
+     "t": "p",
+     "html": "Just because a grown up, a book or someone with lots of followers says something, that does not make it true. Ask where it came from. And remember, imagination and feelings are wonderful, but they are not the same as knowledge. It is fine to feel your team will win. That does not make it true."
+    },
+    {
+     "t": "try",
+     "text": "Sort these four. I watched a rainbow appear after the rain. (Observation.) I bit a lemon and my mouth puckered up. (Experience.) My grandma told me about a flood in her village when she was little. (Collective account.) The last nine marbles were all red, so the next one is probably red too. (Induction.)"
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"How Do We Really Know Things?\"><defs><clipPath id=\"cv-how-do-we-really-know-things\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-how-do-we-really-know-things\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-how-do-we-really-know-things)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FFE0B2\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#E8A87C\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#FFF8E1\"/><g clip-path=\"url(#sc-how-do-we-really-know-things)\"><circle cx=\"52\" cy=\"48\" r=\"12\" fill=\"#FFD54F\"/><line x1=\"68\" y1=\"48\" x2=\"76\" y2=\"48\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"63\" y1=\"59\" x2=\"69\" y2=\"65\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"64\" x2=\"52\" y2=\"72\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"41\" y1=\"59\" x2=\"35\" y2=\"65\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"48\" x2=\"28\" y2=\"48\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"41\" y1=\"37\" x2=\"35\" y2=\"31\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"32\" x2=\"52\" y2=\"24\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"63\" y1=\"37\" x2=\"69\" y2=\"31\" stroke=\"#FFB300\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"222\" y=\"86\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"46\" font-weight=\"800\" fill=\"#F9A825\">?</text><rect x=\"176\" y=\"152\" width=\"88\" height=\"72\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E0E0E0\" stroke-width=\"2\"/><line x1=\"188\" y1=\"172\" x2=\"252\" y2=\"172\" stroke=\"#B2EBF2\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"188\" y1=\"186\" x2=\"252\" y2=\"186\" stroke=\"#B2EBF2\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"188\" y1=\"200\" x2=\"232\" y2=\"200\" stroke=\"#B2EBF2\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"238,132 262,138 258,146 234,140\" fill=\"#FFD54F\"/><polygon points=\"258,146 252,158 244,152\" fill=\"#2d3436\"/><circle cx=\"122\" cy=\"122\" r=\"54\" fill=\"rgba(255,255,255,0.4)\" stroke=\"#007C91\" stroke-width=\"9\"/><line x1=\"160\" y1=\"160\" x2=\"198\" y2=\"198\" stroke=\"#007C91\" stroke-width=\"11\" stroke-linecap=\"round\"/><ellipse cx=\"104\" cy=\"102\" rx=\"10\" ry=\"14\" fill=\"#8D6E63\" transform=\"rotate(-18 104 102)\"/><ellipse cx=\"130\" cy=\"126\" rx=\"10\" ry=\"14\" fill=\"#8D6E63\" transform=\"rotate(18 130 126)\"/><ellipse cx=\"106\" cy=\"148\" rx=\"10\" ry=\"14\" fill=\"#8D6E63\" transform=\"rotate(-14 106 148)\"/></g></g><text x=\"157\" y=\"270\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">How Do We</text><text x=\"157\" y=\"296\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Really Know</text><text x=\"157\" y=\"322\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Things?</text><line x1=\"128\" y1=\"339\" x2=\"144\" y2=\"339\" stroke=\"#C2410C\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"339\" r=\"3.5\" fill=\"#C2410C\"/><line x1=\"170\" y1=\"339\" x2=\"186\" y2=\"339\" stroke=\"#C2410C\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"79\" y=\"372\" width=\"67\" height=\"26\" rx=\"13\" fill=\"#C2410C\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">LESSON</text><rect x=\"154\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#C2410C\" stroke-width=\"1.5\"/><text x=\"195\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#C2410C\">AGES 12+</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  },
+  {
+   "id": "who-decides-what-is-fair",
+   "title": "Who Decides What Is Fair?",
+   "age": "12+",
+   "type": "lesson",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Fair is a small word with a big job. But fair does not always mean the same for everyone."
+    },
+    {
+     "t": "p",
+     "html": "Imagine two children sharing a cake. Cutting it into two equal pieces seems fair. But what if one child has not eaten all day and the other just had lunch? Then giving more to the hungry child might be fairer. Sometimes fair means equal. Sometimes fair means giving each person what they need."
+    },
+    {
+     "t": "p",
+     "html": "So who decides? Sometimes rules decide, like the rules of a game. Sometimes a teacher or a parent decides. And sometimes the whole group decides by talking and listening to each other. The best kind of fair is decided together."
+    },
+    {
+     "t": "p",
+     "html": "Think of a tall child and a small child watching a game over a fence. The tall child can see fine. The small child cannot see at all. Giving them both the same box to stand on is equal, but it is not fair. Giving the small child a taller box is fair, because then both can see."
+    },
+    {
+     "t": "p",
+     "html": "Fairness is about two things. Everyone gets what they need. And everyone gets heard."
+    },
+    {
+     "t": "try",
+     "text": "Think of a time something felt unfair to you. What would have made it fair? Now think of a time something felt unfair to someone else. What could you do to help make it fair?"
+    }
+   ],
+   "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 450\" role=\"img\" aria-label=\"Who Decides What Is Fair?\"><defs><clipPath id=\"cv-who-decides-what-is-fair\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" rx=\"16\"/></clipPath><clipPath id=\"sc-who-decides-what-is-fair\"><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\"/></clipPath></defs><g clip-path=\"url(#cv-who-decides-what-is-fair)\"><rect x=\"0\" y=\"0\" width=\"300\" height=\"450\" fill=\"#FFE0B2\"/><rect x=\"0\" y=\"0\" width=\"14\" height=\"450\" fill=\"#E8A87C\"/><rect x=\"22\" y=\"16\" width=\"256\" height=\"224\" rx=\"16\" fill=\"#FCE4EC\"/><g clip-path=\"url(#sc-who-decides-what-is-fair)\"><path d=\"M22 240 L22 226 Q 90 194 150 214 T 278 208 L278 240 Z\" fill=\"#F8BBD0\"/><path d=\"M22 240 L22 240 Q 110 212 190 230 T 278 224 L278 240 Z\" fill=\"#F48FB1\"/><rect x=\"110\" y=\"180\" width=\"80\" height=\"8\" rx=\"4\" fill=\"#8D6E63\"/><rect x=\"147\" y=\"70\" width=\"6\" height=\"112\" fill=\"#8D6E63\"/><rect x=\"70\" y=\"66\" width=\"160\" height=\"6\" rx=\"3\" fill=\"#8D6E63\"/><circle cx=\"150\" cy=\"60\" r=\"5\" fill=\"#F9A825\"/><line x1=\"80\" y1=\"72\" x2=\"60\" y2=\"118\" stroke=\"#8D6E63\" stroke-width=\"2\"/><line x1=\"80\" y1=\"72\" x2=\"100\" y2=\"118\" stroke=\"#8D6E63\" stroke-width=\"2\"/><path d=\"M58 118 A22 13 0 0 0 102 118 Z\" fill=\"#B0BEC5\"/><polygon points=\"70,116 90,116 80,94\" fill=\"#F48FB1\"/><circle cx=\"80\" cy=\"92\" r=\"3\" fill=\"#E53935\"/><line x1=\"220\" y1=\"72\" x2=\"200\" y2=\"118\" stroke=\"#8D6E63\" stroke-width=\"2\"/><line x1=\"220\" y1=\"72\" x2=\"240\" y2=\"118\" stroke=\"#8D6E63\" stroke-width=\"2\"/><path d=\"M198 118 A22 13 0 0 0 242 118 Z\" fill=\"#B0BEC5\"/><circle cx=\"220\" cy=\"102\" r=\"11\" fill=\"#E53935\"/><path d=\"M220 92 q10 -8 16 0 q-8 6 -16 0 Z\" fill=\"#43A047\"/></g></g><text x=\"157\" y=\"283\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">Who Decides</text><text x=\"157\" y=\"309\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"21\" font-weight=\"800\" fill=\"#2d3436\">What Is Fair?</text><line x1=\"128\" y1=\"326\" x2=\"144\" y2=\"326\" stroke=\"#C2410C\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"157\" cy=\"326\" r=\"3.5\" fill=\"#C2410C\"/><line x1=\"170\" y1=\"326\" x2=\"186\" y2=\"326\" stroke=\"#C2410C\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"79\" y=\"372\" width=\"67\" height=\"26\" rx=\"13\" fill=\"#C2410C\"/><text x=\"112\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">LESSON</text><rect x=\"154\" y=\"372\" width=\"82\" height=\"26\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#C2410C\" stroke-width=\"1.5\"/><text x=\"195\" y=\"389\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#C2410C\">AGES 12+</text><text x=\"157\" y=\"430\" text-anchor=\"middle\" font-family=\"Nunito, Segoe UI, system-ui, sans-serif\" font-size=\"9\" font-weight=\"700\" letter-spacing=\"2.5\" fill=\"#8a9499\">CLASS WITH MASON</text><rect x=\"5\" y=\"5\" width=\"290\" height=\"440\" rx=\"16\" fill=\"none\" stroke=\"rgba(45,52,54,0.16)\" stroke-width=\"1.5\"/></svg>"
+  }
+ ]
+}
