@@ -1,0 +1,1591 @@
+{
+ "version": 1,
+ "updated": "2026-12-10",
+ "tabs": [
+  {
+   "id": "critical",
+   "title": "Critical Thinking",
+   "subtitle": "Ask big questions and think carefully about the world around us.",
+   "color": "#FFE0B2",
+   "items": [
+    {
+     "id": "lie-truth-and-opinion",
+     "title": "Lie, Truth and Opinion",
+     "age": "6-8",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Some words sound the same but mean very different things. Truth, lie and opinion are three of them. Once you know how to tell them apart, you can think clearly about anything anyone tells you."
+      },
+      {
+       "t": "p",
+       "html": "<b>Truth.</b> A truth is something someone says that matches the real world when we check it. Cats have four legs. Go and look at a cat. Yes, four legs. That matches the real world, so it is true."
+      },
+      {
+       "t": "p",
+       "html": "<b>Lie.</b> A lie, or a false statement, is something someone says that does not match the real world when we check it. Cats have ten legs. Go and look at a cat. No, no ten legs. That does not match, so it is false."
+      },
+      {
+       "t": "p",
+       "html": "<b>Opinion.</b> An opinion is something we say that we cannot check yet. It might be a feeling, or it might be about something that has not happened. Chocolate ice cream is the best flavour. That is just how someone feels. Our team will win tomorrow's game. The game has not happened yet, so nobody can check it."
+      },
+      {
+       "t": "p",
+       "html": "Here is a big idea. Just because a grown up, a teacher or someone famous says something, that does not make it true all by itself. Always ask, does this match the real world? That is how we check, not just who said it."
+      },
+      {
+       "t": "p",
+       "html": "One more surprise. Being true and being kind are two different things. A sentence can be true and still be about something sad. And someone can say something false while still trying to be nice. Truth only tells us if words match the world. It does not tell us if something is good or kind. That is a different question, and it matters too. We need both, honesty and kindness."
+      },
+      {
+       "t": "try",
+       "text": "Read each sentence and decide, truth, lie or opinion? A week has seven days. (True, check a calendar.) Fish can fly like birds. (False, fish swim.) Puppies are the cutest animals. (Opinion, cuteness is a feeling.) It will be sunny tomorrow. (Opinion, tomorrow has not happened yet.)"
+      }
+     ]
+    },
+    {
+     "id": "why-do-rules-exist",
+     "title": "Why Do Rules Exist?",
+     "age": "6-8",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Rules are like the lines on a football pitch. They do not stop the game. They make the game work."
+      },
+      {
+       "t": "p",
+       "html": "Think of the rule to look both ways before you cross the road. That rule keeps you safe. Think of the rule to take turns on the swings. That rule keeps things fair, so everyone gets a go."
+      },
+      {
+       "t": "p",
+       "html": "Imagine a classroom with no rules at all. Everyone talks at once. Nobody can hear the teacher. Books go missing. Games fall apart because nobody agrees how to play. Rules hold the whole day together."
+      },
+      {
+       "t": "p",
+       "html": "Some rules keep us safe. Some rules keep things fair. And some rules help us live well together, like saying please and thank you, or putting your rubbish in the bin."
+      },
+      {
+       "t": "p",
+       "html": "Rules are not always perfect. Sometimes a rule is old or unfair, and then it is good to ask why it exists. Grown ups can change rules, and children can ask questions about them. A good rule is one you can explain."
+      },
+      {
+       "t": "try",
+       "text": "Pick one rule at home or at school. Ask yourself, what would happen if this rule went away? If the answer is that someone could get hurt or be treated unfairly, that rule is doing a good job."
+      }
+     ]
+    },
+    {
+     "id": "can-one-person-change-a-whole-group",
+     "title": "Can One Person Change a Whole Group?",
+     "age": "9-11",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Yes, and it happens more often than you think. A group is just people, and people watch each other."
+      },
+      {
+       "t": "p",
+       "html": "Imagine a playground where everyone drops their sweet wrappers on the ground. One child picks up a wrapper and puts it in the bin. Another child sees it and does the same. By the end of the week, the playground is clean. One person started it."
+      },
+      {
+       "t": "p",
+       "html": "Or imagine a class where everyone is laughing at one child. One child says, \"That is not fair. Stop.\" It is hard to be the first voice. But once one person speaks, others often find their courage too."
+      },
+      {
+       "t": "p",
+       "html": "One person can also change a group in a bad way, by starting a mean joke or breaking a rule. So the power goes both ways. That is why it matters what you choose to start."
+      },
+      {
+       "t": "p",
+       "html": "You do not need to be the loudest or the oldest. You just need to do the right thing where people can see it. Good actions are catching, just like yawns."
+      },
+      {
+       "t": "try",
+       "text": "Do one kind thing today where others can see it. Hold a door, share your crayons, pick up litter. Then watch what happens next."
+      }
+     ]
+    },
+    {
+     "id": "what-makes-a-decision-wise",
+     "title": "What Makes a Decision Wise?",
+     "age": "9-11",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "A wise decision is not the quickest one. It is the one you still feel good about tomorrow."
+      },
+      {
+       "t": "p",
+       "html": "Suppose you get some pocket money. You could spend it all at once on sweets, or save a little for a toy you really want. The sweets feel good now. The toy feels good for a long time. A wise choice thinks about what happens next."
+      },
+      {
+       "t": "p",
+       "html": "Suppose a friend tells you a secret and asks you to keep it, then another friend asks you to tell. A wise choice asks, who could this hurt? A promise is a small thing to break and a big thing to keep."
+      },
+      {
+       "t": "p",
+       "html": "Wise people do three things before they decide. They stop and take a breath. They think about what happens next. And they ask someone they trust."
+      },
+      {
+       "t": "p",
+       "html": "You will still make mistakes sometimes. Everyone does. A mistake is not the end of the world. It is how you learn to choose better next time."
+      },
+      {
+       "t": "try",
+       "text": "The next time you have to choose, ask three questions. What happens next? Who does it help? How will I feel tomorrow?"
+      }
+     ]
+    },
+    {
+     "id": "how-do-we-really-know-things",
+     "title": "How Do We Really Know Things?",
+     "age": "12+",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Every single thing you believe came from somewhere. Let us become knowledge detectives and find out where."
+      },
+      {
+       "t": "p",
+       "html": "<b>1. Observation.</b> You notice something with your senses, seeing, hearing, smelling, touching or tasting, without it happening to you. You look out of the window and see that it is raining. You did not feel the rain. You just watched it."
+      },
+      {
+       "t": "p",
+       "html": "<b>2. Experience and experiments.</b> This is when something happens to you, or because of you. You run outside and the rain gets you wet. Or you put an ice cube in the sun to test if it melts, and you watch it happen with your own hands."
+      },
+      {
+       "t": "p",
+       "html": "<b>3. Collective accounts.</b> We learn from other people's observations and experiences, through books, news, history or someone telling us a story. You were not alive when dinosaurs walked the Earth, but a book tells you what scientists found by digging up bones. That is real knowledge, but always ask who wrote it, and how did they find out?"
+      },
+      {
+       "t": "p",
+       "html": "<b>4. Logical inference.</b> Sometimes we cannot see or test something, so we think it through. Detectives do this all the time. <b>Induction</b> means spotting a pattern. Every marble you pulled from the bag was red, so the next one is probably red too. <b>Deduction</b> means following a rule. All birds have feathers. A robin is a bird. So a robin has feathers. <b>Abduction</b> means the best guess. You see muddy paw prints from the door to the kitchen, so you guess your dog got outside and came back in. It is probably right, but maybe someone tracked the mud in."
+      },
+      {
+       "t": "p",
+       "html": "Careful, detective. A thought can follow all the rules and still be wrong. All metal sinks in water. This spoon is metal. So this spoon sinks. The thinking is neat, but the first idea is wrong, because some metal boats float. So always check two things. Is the starting idea true? And does the thinking make sense?"
+      },
+      {
+       "t": "p",
+       "html": "Just because a grown up, a book or someone with lots of followers says something, that does not make it true. Ask where it came from. And remember, imagination and feelings are wonderful, but they are not the same as knowledge. It is fine to feel your team will win. That does not make it true."
+      },
+      {
+       "t": "try",
+       "text": "Sort these four. I watched a rainbow appear after the rain. (Observation.) I bit a lemon and my mouth puckered up. (Experience.) My grandma told me about a flood in her village when she was little. (Collective account.) The last nine marbles were all red, so the next one is probably red too. (Induction.)"
+      }
+     ]
+    },
+    {
+     "id": "who-decides-what-is-fair",
+     "title": "Who Decides What Is Fair?",
+     "age": "12+",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Fair is a small word with a big job. But fair does not always mean the same for everyone."
+      },
+      {
+       "t": "p",
+       "html": "Imagine two children sharing a cake. Cutting it into two equal pieces seems fair. But what if one child has not eaten all day and the other just had lunch? Then giving more to the hungry child might be fairer. Sometimes fair means equal. Sometimes fair means giving each person what they need."
+      },
+      {
+       "t": "p",
+       "html": "So who decides? Sometimes rules decide, like the rules of a game. Sometimes a teacher or a parent decides. And sometimes the whole group decides by talking and listening to each other. The best kind of fair is decided together."
+      },
+      {
+       "t": "p",
+       "html": "Think of a tall child and a small child watching a game over a fence. The tall child can see fine. The small child cannot see at all. Giving them both the same box to stand on is equal, but it is not fair. Giving the small child a taller box is fair, because then both can see."
+      },
+      {
+       "t": "p",
+       "html": "Fairness is about two things. Everyone gets what they need. And everyone gets heard."
+      },
+      {
+       "t": "try",
+       "text": "Think of a time something felt unfair to you. What would have made it fair? Now think of a time something felt unfair to someone else. What could you do to help make it fair?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rhymes",
+   "title": "Rhymes & Poems",
+   "subtitle": "Sing, clap and feel the rhythm of nature and friendship.",
+   "color": "#B2EBF2",
+   "items": [
+    {
+     "id": "the-little-seed-that-waited",
+     "title": "The Little Seed That Waited",
+     "age": "6-8",
+     "type": "rhyme",
+     "blocks": [
+      {
+       "t": "rhyme",
+       "lines": [
+        "In the dark earth, soft and deep,",
+        "a little seed lay fast asleep.",
+        "\"When will I grow?\" it asked the ground,",
+        "\"I want to be tall, so strong and sound.\"",
+        "The rain came down, soft and slow,",
+        "\"Drink, little seed, and you will grow.\"",
+        "The sun looked in with golden light,",
+        "\"Wake up now, the day is bright.\"",
+        "The seed pushed up, a tiny green shoot,",
+        "with a brave stem and a little root.",
+        "It grew and grew through summer days,",
+        "and danced and swayed in the sun's warm rays."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "raindrop-s-journey",
+     "title": "Raindrop's Journey",
+     "age": "6-8",
+     "type": "rhyme",
+     "blocks": [
+      {
+       "t": "rhyme",
+       "lines": [
+        "I am a raindrop, small and round,",
+        "I tumble from a cloud to the ground.",
+        "I splash on rooftops, I patter on leaves,",
+        "I slide down windows and under the eaves.",
+        "I join a stream that runs to the sea,",
+        "I dance with the waves, wild and free.",
+        "The sun comes out and calls me home,",
+        "up through the sky, I float and roam.",
+        "I turn to mist, I rise so high,",
+        "and hide away in the big blue sky.",
+        "Then I grow heavy, I fall once more,",
+        "a raindrop again, just like before."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "the-tree-that-knew-everyone",
+     "title": "The Tree That Knew Everyone",
+     "age": "9-11",
+     "type": "rhyme",
+     "blocks": [
+      {
+       "t": "rhyme",
+       "lines": [
+        "There stood an oak on a grassy hill,",
+        "its branches wide and its leaves so still.",
+        "It knew the robin, it knew the wren,",
+        "it knew the fox and the farmer's hen.",
+        "It knew the children who played below,",
+        "it knew the seeds and the winds that blow.",
+        "In spring it wore a bright green crown,",
+        "in autumn gold leaves fluttered down.",
+        "At night it whispered, \"Sleep tight, my dears,",
+        "I have watched you grow for a hundred years.\"",
+        "It knew us all, both big and small,",
+        "the oldest tree, the friend of all."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "whispers-of-the-wind",
+     "title": "Whispers of the Wind",
+     "age": "9-11",
+     "type": "rhyme",
+     "blocks": [
+      {
+       "t": "rhyme",
+       "lines": [
+        "The wind goes whispering through the trees,",
+        "it tickles the leaves and hums with the bees.",
+        "It lifts the kite on a bright spring day,",
+        "and helps the little boats sail away.",
+        "It rustles the grass and it ruffles your hair,",
+        "it carries the smell of rain through the air.",
+        "It sings through the window, it taps on the door,",
+        "it dances with dust on the kitchen floor.",
+        "Sometimes it roars and sometimes it sighs,",
+        "it races the clouds across the skies.",
+        "But soft or strong, it is always near,",
+        "it whispers softly for all to hear."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "roots-deep-branches-high",
+     "title": "Roots Deep, Branches High",
+     "age": "12+",
+     "type": "rhyme",
+     "blocks": [
+      {
+       "t": "rhyme",
+       "lines": [
+        "Roots go deep in the earth below,",
+        "where the quiet worms and beetles go.",
+        "They drink the rain and they hold on tight,",
+        "they keep the tree safe through day and night.",
+        "Branches reach high to the bright blue sky,",
+        "where the birds sing sweet and the clouds drift by.",
+        "Leaves catch the sun and they shimmer green,",
+        "the prettiest sight you have ever seen.",
+        "A tree stands tall, both deep and high,",
+        "its roots in the earth, its head in the sky.",
+        "Be like a tree, so strong and tall,",
+        "with roots below and the sun for all."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "the-circle-of-giving",
+     "title": "The Circle of Giving",
+     "age": "12+",
+     "type": "rhyme",
+     "blocks": [
+      {
+       "t": "rhyme",
+       "lines": [
+        "The sun gives light to the flowers below,",
+        "the rain gives a drink so the flowers can grow.",
+        "The flowers give honey to the busy bee,",
+        "the bee gives a buzz to the apple tree.",
+        "The tree gives shade on a hot summer's day,",
+        "and apples for children who come out to play.",
+        "We give thanks for the sun and the rain,",
+        "we plant new seeds in the earth again.",
+        "We share what we have with a friend in need,",
+        "a smile, a story, a book to read.",
+        "Round and round, the giving goes,",
+        "the circle grows as the garden grows."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "twinkle-twinkle-little-star",
+     "title": "Twinkle Twinkle Little Star",
+     "age": "6-8",
+     "type": "rhyme",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Here is the rhyme we all love to sing, the same one playing in the music player above."
+      },
+      {
+       "t": "rhyme",
+       "lines": [
+        "Twinkle, twinkle, little star,",
+        "How I wonder what you are!",
+        "Up above the world so high,",
+        "Like a diamond in the sky.",
+        "Twinkle, twinkle, little star,",
+        "How I wonder what you are!",
+        "When the blazing sun is gone,",
+        "When he nothing shines upon,",
+        "Then you show your little light,",
+        "Twinkle, twinkle, all the night.",
+        "Twinkle, twinkle, little star,",
+        "How I wonder what you are!"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "commune",
+   "title": "The Commune",
+   "subtitle": "Stories of friends living, working and caring for each other.",
+   "color": "#C8E6C9",
+   "items": [
+    {
+     "id": "episode-1-the-first-garden",
+     "title": "Episode 1 – The First Garden",
+     "age": "6-8",
+     "type": "story",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Spring came to Willow Vale, a small village by a slow river. The sun warmed the fields, the birds sang in the hedges, and the old field behind the school stood empty, full of weeds and old stones."
+      },
+      {
+       "t": "p",
+       "html": "\"What a waste,\" said Mr. Barlow, the old gardener, as he leaned on his spade. \"This field could feed half the village if we worked it together.\""
+      },
+      {
+       "t": "p",
+       "html": "Maya, who was eleven, jumped up. \"Let us do it! We can make a garden that belongs to everyone.\""
+      },
+      {
+       "t": "p",
+       "html": "Her little brother Ravi, who was seven, clapped his hands. \"I want to grow pumpkins as big as my head!\""
+      },
+      {
+       "t": "p",
+       "html": "Their friend Noor, who was ten, took out a notebook. \"We need a plan,\" she said. \"Beds for carrots, beds for beans, and a sunny corner for sunflowers.\""
+      },
+      {
+       "t": "p",
+       "html": "On Saturday morning, the whole village came. Mothers brought spades. Fathers brought wheelbarrows. Grandmothers brought sandwiches and lemonade. Even old Mrs. Ade, the baker, came with a basket of warm buns."
+      },
+      {
+       "t": "p",
+       "html": "Maya dug the first row, and the earth was soft and dark. Ravi carried the seeds in a little tin, very carefully, so none would spill. Noor drew a map of the beds on a big piece of paper and pinned it to the fence."
+      },
+      {
+       "t": "p",
+       "html": "Mr. Barlow showed them how to plant. \"Not too deep,\" he said. \"And water gently, like rain, not like a river.\""
+      },
+      {
+       "t": "p",
+       "html": "By evening, the field was no longer empty. Neat rows of seeds slept under the soil. The children were muddy up to their elbows, and very proud."
+      },
+      {
+       "t": "p",
+       "html": "They made a wooden sign and painted it bright yellow. It said, \"Willow Vale Garden. Everyone helps. Everyone shares.\""
+      },
+      {
+       "t": "p",
+       "html": "That night, as Maya brushed the mud off her shoes, she whispered, \"Grow, little seeds, grow.\" And somewhere under the dark earth, the seeds began to wake."
+      }
+     ]
+    },
+    {
+     "id": "episode-2-sharing-the-harvest",
+     "title": "Episode 2 – Sharing the Harvest",
+     "age": "6-8",
+     "type": "story",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Summer came, and the Willow Vale garden grew like magic. The bean plants climbed their poles. The carrots pushed their orange shoulders out of the soil. The pumpkins swelled, round and green, and the sunflowers turned their faces to the sun."
+      },
+      {
+       "t": "p",
+       "html": "\"It is time,\" said Mr. Barlow one warm morning. \"The harvest is ready, and a harvest is for sharing.\""
+      },
+      {
+       "t": "p",
+       "html": "The children ran to the garden with baskets. Maya picked the beans, snap, snap, snap, until her basket was full. Noor pulled carrots, and each one came up with a happy pop. Ravi found the biggest pumpkin of all, and he hugged it like a baby."
+      },
+      {
+       "t": "p",
+       "html": "\"This one is mine,\" he said. \"I grew it. I watered it every day.\""
+      },
+      {
+       "t": "p",
+       "html": "Maya looked at him. \"We all watered it, Ravi. The garden belongs to everyone, remember? That is what the sign says.\""
+      },
+      {
+       "t": "p",
+       "html": "Ravi thought about this. He looked at the pumpkin, and then he looked at all the other baskets. \"All right,\" he said at last. \"But I get the first slice of pumpkin pie.\""
+      },
+      {
+       "t": "p",
+       "html": "That afternoon, the whole village ate together at one long table in the square. Mrs. Ade had baked carrot cake and pumpkin pie. There were beans in butter, and fresh bread, and lemonade in big jugs."
+      },
+      {
+       "t": "p",
+       "html": "Everyone brought something. The blacksmith brought chairs. The teacher brought a story. The twins brought a song, and soon the whole table was singing."
+      },
+      {
+       "t": "p",
+       "html": "Ravi ate three slices of pie, and his smile was wider than the pumpkin had been. \"Sharing tastes better,\" he said, with crumbs on his chin."
+      },
+      {
+       "t": "p",
+       "html": "Before they went home, Noor showed them her best idea. She had saved seeds from the biggest carrots and the sweetest beans, and put them in little paper packets."
+      },
+      {
+       "t": "p",
+       "html": "\"For next year,\" she said. \"So the garden can grow again.\""
+      },
+      {
+       "t": "p",
+       "html": "Maya tucked a packet into her pocket. Next year already felt like a promise."
+      }
+     ]
+    },
+    {
+     "id": "episode-3-the-broken-fence",
+     "title": "Episode 3 – The Broken Fence",
+     "age": "9-11",
+     "type": "story",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "One wild night, a storm came to Willow Vale. The wind howled down the valley. The rain rattled the windows. And in the morning, the children found that the garden fence had fallen flat."
+      },
+      {
+       "t": "p",
+       "html": "Worse still, the fence had fallen right where the goats lived. The goats had walked in during the night and eaten half the lettuce, all the young peas, and one whole row of carrots."
+      },
+      {
+       "t": "p",
+       "html": "\"It is the blacksmith's fault,\" said one villager. \"He built that fence, and it was weak.\""
+      },
+      {
+       "t": "p",
+       "html": "\"It is the goatherd's fault,\" said another. \"His goats should have been locked in.\""
+      },
+      {
+       "t": "p",
+       "html": "Soon everyone was blaming everyone else, and nobody was fixing anything. The goats watched from the corner, chewing, as if it were all a great joke."
+      },
+      {
+       "t": "p",
+       "html": "Maya stood on an old crate and clapped her hands. \"Stop!\" she said. \"Blaming will not mend the fence. Let us fix it together instead.\""
+      },
+      {
+       "t": "p",
+       "html": "There was a quiet moment. Then Mr. Barlow nodded. \"The girl is right. Fetch the hammers.\""
+      },
+      {
+       "t": "p",
+       "html": "So they worked. The blacksmith brought new posts. The goatherd brought strong rope. The children held the fence steady while the grown ups nailed it back together. Ravi found a bucket of bright paint, and they painted the fence yellow, blue and green, the colours of the garden."
+      },
+      {
+       "t": "p",
+       "html": "When it was done, the fence was stronger than before, and much prettier. The goatherd promised to lock his goats in at night, and the blacksmith promised to check the posts every spring. Ravi, who had been very quiet all afternoon, looked at the bright fence and said, \"It looks like a rainbow now.\""
+      },
+      {
+       "t": "p",
+       "html": "That evening, Noor painted a new sign and nailed it to the gate. It said, \"Fixing is better than blaming.\""
+      },
+      {
+       "t": "p",
+       "html": "Maya smiled. The lettuce was gone, but the village had learned something better than lettuce. It had learned how to mend things together."
+      }
+     ]
+    },
+    {
+     "id": "episode-4-when-the-well-ran-low",
+     "title": "Episode 4 – When the Well Ran Low",
+     "age": "9-11",
+     "type": "story",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "That summer was the hottest anyone in Willow Vale could remember. The sun shone day after day. The grass turned pale. The river shrank to a thin ribbon, and the old well in the square, the well the whole village drank from, began to run low."
+      },
+      {
+       "t": "p",
+       "html": "\"We must share the water with care,\" said Mrs. Ade, \"or there will not be enough for everyone.\""
+      },
+      {
+       "t": "p",
+       "html": "The village met under the big oak tree. Maya listened as the grown ups talked. Someone suggested watering the garden only in the cool morning, when the water would not vanish in the sun. Someone else suggested saving the water from washing vegetables and using it on the plants."
+      },
+      {
+       "t": "p",
+       "html": "Ravi had a question. \"What about my bath?\" he asked. \"Can I still have a bath?\""
+      },
+      {
+       "t": "p",
+       "html": "\"A short one,\" laughed his mother. \"And you can share the bath water with the tomatoes.\""
+      },
+      {
+       "t": "p",
+       "html": "The children made a plan of their own. Noor taught the younger children a song about saving water, and they sang it as they carried their watering cans, two by two, in the early morning when the air was still cool."
+      },
+      {
+       "t": "p",
+       "html": "They were careful. They watered the roots, not the leaves. They covered the soil with straw so the damp would stay in. They counted every bucket."
+      },
+      {
+       "t": "p",
+       "html": "For three weeks, the sky stayed blue and empty. The well dropped lower and lower. Maya began to worry. What if the garden dried up? What if the village had no water at all?"
+      },
+      {
+       "t": "p",
+       "html": "Then one evening, the wind changed. Clouds rolled over the hills, fat and grey. The first drops fell on the dusty road, and then the rain came down, soft and steady, all night long."
+      },
+      {
+       "t": "p",
+       "html": "In the morning, the well was full again. The garden smelled of wet earth. The sunflowers stood tall, and the children danced in the puddles."
+      },
+      {
+       "t": "p",
+       "html": "But the village did not forget the dry weeks. They built a big rain barrel beside the barn, to catch the rain from the roof. \"For next time,\" said Mr. Barlow. And Maya wrote on the barrel in white paint, \"Water is for everyone.\""
+      }
+     ]
+    },
+    {
+     "id": "episode-5-a-new-friend-arrives",
+     "title": "Episode 5 – A New Friend Arrives",
+     "age": "12+",
+     "type": "story",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "One grey morning in autumn, a cart rolled into Willow Vale and stopped outside the empty cottage at the end of the lane. A family climbed down, a mother, a father, and a girl of about nine, with dark curly hair and a small red suitcase."
+      },
+      {
+       "t": "p",
+       "html": "The girl's name was Ana. She had come from the city, far away, and she looked at the village with wide eyes, as if she were not quite sure it was real."
+      },
+      {
+       "t": "p",
+       "html": "Maya, Ravi and Noor watched from the garden gate. \"Go and say hello,\" whispered Noor."
+      },
+      {
+       "t": "p",
+       "html": "\"You go,\" said Ravi."
+      },
+      {
+       "t": "p",
+       "html": "So Maya went, because she was the oldest, and being the oldest sometimes means going first."
+      },
+      {
+       "t": "p",
+       "html": "\"Hello,\" she said. \"I am Maya. That is the garden. Do you want to see it?\""
+      },
+      {
+       "t": "p",
+       "html": "Ana nodded, just a little. She followed Maya to the garden, and her eyes grew wider still. She had never seen a garden where everyone worked together. In the city, her family had only a small window box with two pots of mint."
+      },
+      {
+       "t": "p",
+       "html": "\"I know about herbs,\" she said quietly. \"Mint likes shade. Basil likes sun. And rosemary likes to be left alone.\""
+      },
+      {
+       "t": "p",
+       "html": "Mr. Barlow heard her and laughed. \"Then you know more than most of us. Will you teach us?\""
+      },
+      {
+       "t": "p",
+       "html": "So Ana planted a little herb bed in the sunny corner, mint and basil and rosemary, and she showed the children how to pinch the leaves so the plants would grow bushy."
+      },
+      {
+       "t": "p",
+       "html": "At the end of the day, Ana planted a rose by the door of the cottage, a cutting Mrs. Ade had given her. \"So it feels like home,\" she said."
+      },
+      {
+       "t": "p",
+       "html": "That evening, Ana's mother knocked on Maya's door with a plate of warm honey cakes, the kind they made in the city. \"Thank you,\" she said, \"for making my daughter feel welcome.\""
+      },
+      {
+       "t": "p",
+       "html": "And as Maya ate a honey cake on the doorstep, she thought that a village is like a garden. It grows when someone new is planted in it, and given a little care."
+      }
+     ]
+    },
+    {
+     "id": "episode-6-the-night-of-the-storm",
+     "title": "Episode 6 – The Night of the Storm",
+     "age": "12+",
+     "type": "story",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "It was the biggest storm Willow Vale had ever seen. It came in the night, when everyone was asleep. The wind tore at the roofs. The rain hammered the windows. Lightning split the sky, and a great branch crashed down across the road."
+      },
+      {
+       "t": "p",
+       "html": "Maya woke to the sound of the wind and pulled her blanket over her head. Beside her, Ravi was sitting up in bed, his eyes wide."
+      },
+      {
+       "t": "p",
+       "html": "\"Is the garden all right?\" he whispered."
+      },
+      {
+       "t": "p",
+       "html": "\"We will see in the morning,\" said Maya, though her heart was thumping. \"Hold my hand.\""
+      },
+      {
+       "t": "p",
+       "html": "When morning came, the village looked as if a giant had walked through it. Branches lay everywhere. The sunflowers were bent double. The bean poles had fallen like matchsticks. The painted fence leaned at a funny angle."
+      },
+      {
+       "t": "p",
+       "html": "For a moment, nobody knew what to do. Then Mrs. Ade came out of her bakery with a pot of soup. \"Eat first,\" she said. \"Then we work.\""
+      },
+      {
+       "t": "p",
+       "html": "So they ate, and then they worked, all of them together. Ana's family came too, though they had only lived in the village for a few weeks. Ana's father sawed the fallen branch. Ana's mother tied up the sunflowers with soft string. Mr. Barlow propped up the bean poles. The children carried away the broken branches, armful by armful."
+      },
+      {
+       "t": "p",
+       "html": "By evening, the garden was tidy again. The fence was straight. The sunflowers stood up, a little bent, but alive. And in the middle of the garden, where the old branch had fallen, they dug a hole and planted a young apple tree together, everyone taking a turn with the spade."
+      },
+      {
+       "t": "p",
+       "html": "\"Why an apple tree?\" asked Ravi."
+      },
+      {
+       "t": "p",
+       "html": "\"Because it will grow as we grow,\" said Mr. Barlow. \"And one day, children who are not even born yet will eat its apples.\""
+      },
+      {
+       "t": "p",
+       "html": "That night, as the stars came out over a quiet village, Maya sat by her window and thought about everything the year had taught her. A garden needs many hands. A village needs many hearts. And the strongest thing in Willow Vale was not a fence or a wall. It was the promise everyone had made, without ever saying it aloud: we look after each other."
+      },
+      {
+       "t": "p",
+       "html": "And in the garden, under the new apple tree, the little sign still said, \"Everyone helps. Everyone shares.\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ecology",
+   "title": "Social Ecology",
+   "subtitle": "How people and nature live as one big family.",
+   "color": "#DCEDC8",
+   "items": [
+    {
+     "id": "what-is-a-community",
+     "title": "What Is a Community?",
+     "age": "6-8",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "A community is a group of people who live near each other, or who share something that matters to them. Your street is a community. Your school is a community. Your family is a community too."
+      },
+      {
+       "t": "p",
+       "html": "Like a garden, a community grows when people care for it. Everyone has a part to play. Some people bake bread. Some people fix bikes. Some people tell stories. When everyone shares what they can do, the whole community is stronger."
+      },
+      {
+       "t": "p",
+       "html": "You are part of many communities already, and each one is better because you are in it. When you help your community, you help yourself too, because a strong community looks after everyone in it."
+      },
+      {
+       "t": "try",
+       "text": "Draw a circle. Write your name in the middle. Around it, write the names of the communities you belong to, your family, your class, your street, your team. Then draw a line from your name to each one, and write one thing you give to that community."
+      }
+     ]
+    },
+    {
+     "id": "bees-flowers-friends",
+     "title": "Bees, Flowers & Friends",
+     "age": "6-8",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "A bee needs a flower. A flower needs a bee. The bee drinks sweet nectar from the flower. The flower gets its pollen carried to other flowers, and that is how new seeds grow. Neither can do it alone."
+      },
+      {
+       "t": "p",
+       "html": "We are like that too. We need farmers to grow our food, teachers to help us learn, and friends to make us laugh. And they need us. The farmer needs people to eat the food. The teacher needs children who ask questions. The friend needs someone to play with."
+      },
+      {
+       "t": "p",
+       "html": "When we help each other, everyone grows, just like the bee and the flower. Next time you see a bee, say thank you in your head, because without bees, there would be far fewer apples, strawberries and flowers."
+      },
+      {
+       "t": "try",
+       "text": "Watch a bee in a garden. What flower does it visit? What do you think the bee gives, and what does it take? Draw the bee and the flower, and draw arrows to show the gifts going both ways."
+      }
+     ]
+    },
+    {
+     "id": "the-web-of-life",
+     "title": "The Web of Life",
+     "age": "9-11",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Everything in nature is joined together, like a spider's web. The sun feeds the grass. The grass feeds the rabbit. The rabbit feeds the fox. The fox leaves droppings that feed the soil, and the soil feeds the grass again. Round and round it goes."
+      },
+      {
+       "t": "p",
+       "html": "If one thread of the web breaks, the whole web shakes. If the bees disappear, the flowers make fewer seeds. If the trees are cut down, the birds lose their homes. If the river is spoiled, the fish have nowhere to live."
+      },
+      {
+       "t": "p",
+       "html": "That is why we look after every part, even the small parts we cannot see. A web is only as strong as its thinnest thread."
+      },
+      {
+       "t": "try",
+       "text": "Pick one thing in your garden or park, a tree, a bird, a worm. Draw a web of all the things it needs, and all the things that need it. How many threads can you find?"
+      }
+     ]
+    },
+    {
+     "id": "why-cities-need-trees",
+     "title": "Why Cities Need Trees",
+     "age": "9-11",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Cities are full of roads, houses and cars. Trees make a city kinder."
+      },
+      {
+       "t": "p",
+       "html": "A tree gives shade on a hot day, so you can sit and rest. Its leaves clean the air you breathe. Its roots drink the rain, so the streets do not flood. Birds nest in its branches, and bees visit its flowers."
+      },
+      {
+       "t": "p",
+       "html": "A street with trees is cooler, quieter and happier than a street without them. People walk more slowly there. They talk to each other more. Children play under the branches."
+      },
+      {
+       "t": "p",
+       "html": "That is why people plant trees in cities, and why we must look after the trees we already have. A tree is not just a decoration. It is a neighbour. Some trees in cities are older than the houses around them, and they have watched whole families grow up beneath their branches."
+      },
+      {
+       "t": "try",
+       "text": "On your street, count the trees. Which one is your favourite? Draw it, and write three things it gives to the people who live near it."
+      }
+     ]
+    },
+    {
+     "id": "power-care-responsibility",
+     "title": "Power, Care & Responsibility",
+     "age": "12+",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Power means you can make things happen. A teacher has power. A parent has power. Even you have power. You can choose to be kind or unkind, to share or to keep, to speak up or to stay quiet."
+      },
+      {
+       "t": "p",
+       "html": "With power comes responsibility. That means thinking about how your choices touch other people and the Earth. A river does not belong to one person. A playground does not belong to one child. A classroom belongs to everyone in it."
+      },
+      {
+       "t": "p",
+       "html": "Some people use their power to take more than they need. They cut down a forest to build a car park, or take the last slice of cake when others have had none. Others use their power to care. They plant trees. They share what they have. They speak up for people who cannot speak for themselves."
+      },
+      {
+       "t": "p",
+       "html": "The question is not whether you have power. You do. The question is how you will use it."
+      },
+      {
+       "t": "try",
+       "text": "Think of one power you have. Maybe you can make your little brother laugh, or help a friend with homework. How can you use that power to help someone today?"
+      }
+     ]
+    },
+    {
+     "id": "building-a-better-tomorrow",
+     "title": "Building a Better Tomorrow",
+     "age": "12+",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Tomorrow is not something that just happens. We build it today, one small choice at a time."
+      },
+      {
+       "t": "p",
+       "html": "When you plant a seed, you are building tomorrow. When you share your lunch, you are building tomorrow. When you say something kind to a new child, you are building tomorrow."
+      },
+      {
+       "t": "p",
+       "html": "Big changes start with small hands. You do not need to wait until you are grown up. The world you want starts with what you do today. The grown ups of tomorrow are the children of today, and that means you."
+      },
+      {
+       "t": "p",
+       "html": "So dream big, and start small. Plant one seed. Share one thing. Say one kind word. Then do it again tomorrow. And if your friends join in, your small steps become big steps, and big steps can change a whole street, a whole school, or a whole town."
+      },
+      {
+       "t": "try",
+       "text": "Write down three small things you can do this week to make your street, your school or your garden a little better. Then do them, and tell someone what happened."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stories",
+   "title": "Stories & Fairy Tales",
+   "subtitle": "Magical tales with hearts of gold and lessons for life.",
+   "color": "#F8BBD0",
+   "items": [
+    {
+     "id": "the-girl-who-spoke-to-rivers",
+     "title": "The Girl Who Spoke to Rivers",
+     "age": "6-8",
+     "type": "story",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "By a slow river, in a village of small white houses, there lived a girl called Mina. Every morning, before breakfast, she went down to the river bank and talked to the water."
+      },
+      {
+       "t": "p",
+       "html": "\"Good morning, River,\" she would say. \"Did you sleep well? Did the moon keep you company?\""
+      },
+      {
+       "t": "p",
+       "html": "The river never answered in words, but Mina was sure it listened. The water gurgled over the stones. The reeds nodded. And Mina felt, in her heart, that the river was her friend."
+      },
+      {
+       "t": "p",
+       "html": "One morning, the river sounded different. Its voice was slow and tired. Its water, which was usually clear as glass, had turned grey. Old cans and plastic bags floated on its surface, and the fish hid under the stones."
+      },
+      {
+       "t": "p",
+       "html": "\"What is wrong, River?\" asked Mina."
+      },
+      {
+       "t": "p",
+       "html": "The river gurgled sadly, and Mina understood. The river was sick, and the sickness came from the village itself. People had been throwing their rubbish into the water for years, a little at a time, until a little had become a lot."
+      },
+      {
+       "t": "p",
+       "html": "Mina ran home and told her mother. Her mother sighed. \"Everyone knows the river is dirty,\" she said. \"But one person cannot clean a whole river.\""
+      },
+      {
+       "t": "p",
+       "html": "\"Then I will find more than one person,\" said Mina."
+      },
+      {
+       "t": "p",
+       "html": "She went to the school and told her friends. She went to the bakery and told the baker. She went to the blacksmith and told him too. And the next morning, twenty children and ten grown ups came down to the river with buckets, gloves and sacks."
+      },
+      {
+       "t": "p",
+       "html": "They worked all day. They pulled out cans and bags and old shoes. They built a little fence of sticks at the bend of the river, to catch anything that floated down. And they put up a sign that said, \"This river is our friend. Please keep it clean.\""
+      },
+      {
+       "t": "p",
+       "html": "It did not happen in one day. But week by week, the water grew clearer. The fish came back. The kingfisher returned to the old willow tree."
+      },
+      {
+       "t": "p",
+       "html": "And every morning, Mina still goes down to the river bank. \"Good morning, River,\" she says. And now the river answers in a bright, happy voice, because someone listened, and then did something about it."
+      }
+     ]
+    },
+    {
+     "id": "the-fox-and-the-village-bell",
+     "title": "The Fox and the Village Bell",
+     "age": "6-8",
+     "type": "story",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "In a village at the edge of a great forest, there stood a tall tower with a big brass bell. When danger came, when fire broke out or wolves came near, the bell would ring, and everyone would run to help."
+      },
+      {
+       "t": "p",
+       "html": "A young fox called Rusty lived in the forest, and he loved the sound of the bell more than anything in the world. It was deep and golden, and it made his whiskers tingle."
+      },
+      {
+       "t": "p",
+       "html": "One quiet afternoon, when no one was looking, Rusty crept up the tower steps, took the rope in his teeth, and rang the bell. Bong! Bong! Bong!"
+      },
+      {
+       "t": "p",
+       "html": "The villagers came running with buckets and sticks, ready for danger. But there was no danger. There was only Rusty, sitting on the tower steps, looking very pleased with himself."
+      },
+      {
+       "t": "p",
+       "html": "\"Naughty fox!\" cried the blacksmith. \"Do not ring the bell unless there is danger.\""
+      },
+      {
+       "t": "p",
+       "html": "But Rusty could not resist. The next week, he rang it again. And the week after that, he rang it twice. Soon, when the bell rang, the villagers only yawned. \"It is just that fox again,\" they said, and went back to their work."
+      },
+      {
+       "t": "p",
+       "html": "Then one hot night, a real fire started in the barn. The hay caught alight, and the flames climbed higher and higher. Rusty saw it from the forest and ran to the tower as fast as his legs could carry him. He rang the bell with all his strength. Bong! Bong! Bong!"
+      },
+      {
+       "t": "p",
+       "html": "Nobody came. They thought it was just the fox again."
+      },
+      {
+       "t": "p",
+       "html": "Rusty knew he had to do something else. He ran down to the square and barked and barked until the baker's dog woke up. The dog barked too, and then the baker woke up, and he saw the flames."
+      },
+      {
+       "t": "p",
+       "html": "\"Fire!\" shouted the baker, and this time the whole village came running with buckets of water. They worked all night, and by morning the fire was out, and the barn, though blackened, was still standing."
+      },
+      {
+       "t": "p",
+       "html": "The villagers looked at Rusty, and Rusty looked at the ground. \"I am sorry,\" he said. \"I rang the bell for fun, and then nobody believed me when it mattered.\""
+      },
+      {
+       "t": "p",
+       "html": "The oldest villager, who had white hair and kind eyes, put a hand on his head. \"A warning is a promise,\" she said. \"If you cry wolf for fun, nobody will come when the wolf is real.\""
+      },
+      {
+       "t": "p",
+       "html": "From that day on, Rusty became the Keeper of the Bell. He polished it every morning, and he only rang it when there was true danger. And the villagers, who had once shaken their fists at him, now waved to him as they passed."
+      },
+      {
+       "t": "p",
+       "html": "For trust, once broken, can be mended, but only by telling the truth, every single time."
+      }
+     ]
+    },
+    {
+     "id": "the-mountain-that-listened",
+     "title": "The Mountain That Listened",
+     "age": "9-11",
+     "type": "story",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "There was a boy called Tam who was angry all the time. He was angry when his porridge was cold. He was angry when his sister borrowed his crayons. He was angry when the rain spoiled his game. He shouted. He kicked stones. He slammed doors."
+      },
+      {
+       "t": "p",
+       "html": "\"Tam, why are you always angry?\" asked his mother."
+      },
+      {
+       "t": "p",
+       "html": "\"Because everything is unfair!\" shouted Tam, and he slammed the door again."
+      },
+      {
+       "t": "p",
+       "html": "One day, an old woman who lived at the top of the lane stopped him. \"I know a place that will listen to you,\" she said. \"Climb the mountain behind the village, and tell it everything that makes you angry. The mountain is very old, and it is a very good listener.\""
+      },
+      {
+       "t": "p",
+       "html": "Tam did not believe her, but he was angry, and angry boys will try anything. So he climbed the mountain, and when he reached the top, he shouted at the rocks and the sky."
+      },
+      {
+       "t": "p",
+       "html": "\"My porridge was cold! My sister took my crayons! The rain spoiled my game! It is all unfair!\""
+      },
+      {
+       "t": "p",
+       "html": "The mountain said nothing. It did not argue. It did not tell him to calm down. It just stood there, big and quiet, and let his words fly away on the wind."
+      },
+      {
+       "t": "p",
+       "html": "Tam shouted until his throat was sore, and then he sat down on a rock, and the quiet settled over him like a blanket. He looked at the village far below, tiny houses and tiny fields, and his anger, which had felt so huge, suddenly felt very small."
+      },
+      {
+       "t": "p",
+       "html": "He climbed back down, and his mother said, \"You look different. What happened up there?\""
+      },
+      {
+       "t": "p",
+       "html": "\"The mountain listened,\" said Tam. \"It did not tell me I was wrong. It just listened.\""
+      },
+      {
+       "t": "p",
+       "html": "After that, Tam tried something new. When his sister borrowed his crayons, he listened to her first, and found out she wanted to draw him a picture. When the rain spoiled his game, he listened to the rain, and found out it sounded like music on the roof."
+      },
+      {
+       "t": "p",
+       "html": "He still got angry sometimes. Everyone does. But now, before he shouted, he took a breath and listened first. And the village, which had once tiptoed around him, began to laugh with him again."
+      },
+      {
+       "t": "p",
+       "html": "For listening is a gift, and the best listeners are the ones who say nothing at all, until the other person has finished."
+      }
+     ]
+    },
+    {
+     "id": "three-seeds-and-a-promise",
+     "title": "Three Seeds and a Promise",
+     "age": "9-11",
+     "type": "story",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Once, in a village where the sun shone warm all year, there lived three sisters, Amara, Bibi and little Chanda. Their grandmother, who had the greenest fingers in the whole valley, called them to her one morning and held out her hand."
+      },
+      {
+       "t": "p",
+       "html": "In her palm lay three seeds, small and brown and ordinary looking. \"One for each of you,\" she said. \"Plant them, water them, and never forget them. A seed is a promise. If you keep it, it will keep its promise to you.\""
+      },
+      {
+       "t": "p",
+       "html": "Amara, who was the oldest, planted her seed the very same day. She dug a neat hole in the garden, tucked the seed in, and watered it every single morning. \"Good morning, seed,\" she would say. \"Grow strong.\""
+      },
+      {
+       "t": "p",
+       "html": "Bibi, who was the middle sister, planted her seed too, but she only remembered to water it sometimes, when she was not busy playing or reading. \"I will water it tomorrow,\" she often said."
+      },
+      {
+       "t": "p",
+       "html": "Chanda, who was the youngest, put her seed in her pocket, meaning to plant it after lunch. But after lunch there was a game to play, and after the game there was a story to hear, and by bedtime the seed was still in her pocket. The next day, she put it in a drawer, so she would not lose it. And there it stayed, forgotten, in the dark."
+      },
+      {
+       "t": "p",
+       "html": "Weeks went by. Amara's seed pushed up a green shoot, and the shoot grew taller and taller, until one morning a great yellow sunflower opened its face to the sun. Bibi's seed grew into a small plant, with a few brave leaves and one pale flower. And Chanda's seed was still in the drawer, dry and quiet."
+      },
+      {
+       "t": "p",
+       "html": "When Chanda saw her sisters' flowers, her eyes filled with tears. \"I broke my promise,\" she said. \"My seed will never grow now.\""
+      },
+      {
+       "t": "p",
+       "html": "But Amara put an arm around her. \"A promise kept late is still worth keeping,\" she said. \"Come on. We will help you.\""
+      },
+      {
+       "t": "p",
+       "html": "So the three sisters planted Chanda's seed together, in the sunniest corner of the garden, and they watered it every day, all three of them, taking turns. It grew slowly, much more slowly than Amara's sunflower, but it grew. And when it finally opened, it was a small white flower, the last of the three, and somehow the sweetest of all."
+      },
+      {
+       "t": "p",
+       "html": "Their grandmother looked at the three flowers and smiled. \"You see?\" she said. \"A promise is not broken just because it is late. The garden does not ask when you planted. It only asks if you kept going.\""
+      },
+      {
+       "t": "p",
+       "html": "And Chanda, who had learned the hardest lesson of all, never forgot a seed again."
+      }
+     ]
+    },
+    {
+     "id": "the-last-firefly-keeper",
+     "title": "The Last Firefly Keeper",
+     "age": "12+",
+     "type": "story",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "In a valley between two hills, where the nights were once bright with fireflies, there lived a girl called Lila. When she was small, the summer nights had sparkled like the sky had fallen to earth. But year by year, the lights had faded. The meadows were mown too short. The flowers were pulled up. The night sky was filled with the glare of new lamps. And one summer, there was only one jar of fireflies left in the whole valley, and Lila was their keeper."
+      },
+      {
+       "t": "p",
+       "html": "She kept them in a glass jar with holes in the lid, and she fed them with drops of honey water. Every evening, she carried them to the old meadow and let them out to fly. Every morning, she counted them back in, one by one, to make sure none was lost."
+      },
+      {
+       "t": "p",
+       "html": "\"Why do you bother?\" asked the other children. \"They are only bugs. They will all be gone soon anyway.\""
+      },
+      {
+       "t": "p",
+       "html": "\"They are not only bugs,\" said Lila. \"They are the lights of the valley. And if we lose the last light, we will forget that the dark was ever beautiful.\""
+      },
+      {
+       "t": "p",
+       "html": "So Lila did something no one else had thought to do. She planted flowers, hundreds of them, along every path and fence in the valley. Moonflowers that opened at dusk. Lavender that smelled sweet in the evening air. Clover that covered the meadows like a soft green blanket."
+      },
+      {
+       "t": "p",
+       "html": "She asked the farmers to leave the edges of their fields wild. She asked the village to turn off the brightest lamps after dark. And she waited."
+      },
+      {
+       "t": "p",
+       "html": "At first, nothing happened. Then, one evening, a single firefly came from over the hill, drawn by the smell of the lavender. Then another. Then ten. Then a hundred."
+      },
+      {
+       "t": "p",
+       "html": "By the longest night of the year, the whole valley glowed. The meadows shimmered. The hedges twinkled. The children ran out in their nightclothes and laughed, catching the light in their hands and letting it go again."
+      },
+      {
+       "t": "p",
+       "html": "And Lila, standing in the middle of the meadow with her empty jar, smiled. She had kept the last light safe, and the last light had brought all the others home."
+      },
+      {
+       "t": "p",
+       "html": "Care for small lights, and they will grow. That is true of fireflies, and it is true of kindness too."
+      }
+     ]
+    },
+    {
+     "id": "when-the-stars-came-down",
+     "title": "When the Stars Came Down",
+     "age": "12+",
+     "type": "story",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "One night, in a village where the children always went to bed on time, something very strange happened. The stars fell out of the sky."
+      },
+      {
+       "t": "p",
+       "html": "It began with one small star, which dropped with a soft plop into the baker's garden. Then another fell onto the school roof. Then another, and another, until the village square was full of fallen stars, lying in the grass like tired little lanterns, their light dim and fading."
+      },
+      {
+       "t": "p",
+       "html": "\"The stars are sick,\" whispered the baker, for stars that fall from the sky are always sick."
+      },
+      {
+       "t": "p",
+       "html": "The children of the village, who had been woken by the strange light, came out in their nightclothes. They gathered the stars gently, one by one, into baskets lined with soft cloth, and carried them up the hill to the old observatory, where the roof opened to the sky."
+      },
+      {
+       "t": "p",
+       "html": "\"What do stars need when they are tired?\" asked the youngest child."
+      },
+      {
+       "t": "p",
+       "html": "\"Rest,\" said the oldest child. \"And songs. And stories.\""
+      },
+      {
+       "t": "p",
+       "html": "So the children sang to the stars, all the songs they knew, lullabies and nursery rhymes and the songs their grandmothers had sung to them. They polished the dim stars with soft cloths. They told them stories about the village, about the river and the garden and the little dog who chased his tail."
+      },
+      {
+       "t": "p",
+       "html": "All night they worked, and slowly, very slowly, the stars began to glow again. First one, then ten, then all of them, until the observatory was brighter than the moon."
+      },
+      {
+       "t": "p",
+       "html": "At dawn, the stars rose up, one by one, and floated back into the sky, where they belonged. But before they left, each star did something kind. It left a tiny spark of light in the pocket of every child who had helped."
+      },
+      {
+       "t": "p",
+       "html": "The children carried those sparks home, and they kept them all their lives. Whenever they felt sad or afraid, they put a hand in their pocket, and the little spark glowed warm."
+      },
+      {
+       "t": "p",
+       "html": "And that is how the village learned that kindness lifts everyone, even the stars. When you help someone who has fallen, you do not lose your own light. You gain a little more of it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "printables",
+   "title": "Printable Activity Sheets",
+   "subtitle": "Colour, cut, think and create. Perfect for home or classroom.",
+   "color": "#FFF9C4",
+   "items": [
+    {
+     "id": "my-neighbourhood-map",
+     "title": "My Neighbourhood Map",
+     "age": "6-8",
+     "type": "activity",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Draw a map of the place where you live, and see your neighbourhood with fresh eyes. You will need a big sheet of paper, pencils and colours."
+      },
+      {
+       "t": "ol",
+       "items": [
+        "Draw your house in the middle of the paper.",
+        "Draw your street, and the streets around it.",
+        "Add your school, the park, the shops, and all the trees you can remember.",
+        "Mark the places where you feel happy with a gold star.",
+        "Mark the places where you would like a tree, a bench or a flower bed with a green circle.",
+        "Show your map to your family and talk about what makes your neighbourhood good, and what would make it better."
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Maps help us see that a neighbourhood is not just roads and houses. It is the people, the trees and the places we love, all joined together."
+      }
+     ]
+    },
+    {
+     "id": "kindness-tree-colouring",
+     "title": "Kindness Tree Colouring",
+     "age": "6-8",
+     "type": "activity",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Grow a tree that is made of kind deeds. You will need paper, pencils and colours."
+      },
+      {
+       "t": "ol",
+       "items": [
+        "Draw a big tree with bare branches on your paper.",
+        "Colour the trunk brown, the sky blue and the grass green.",
+        "Every time you do something kind, draw a leaf on the tree and colour it green.",
+        "Write the kind thing on the leaf, so you remember it.",
+        "At the end of the week, count your leaves. How many did your tree grow?",
+        "Show your tree to your class. Whose tree has the most leaves, and what kind things did they do?"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "A kindness tree reminds us that kind deeds are real, even if we cannot hold them in our hands. Every leaf is a moment when you made the world a little better."
+      }
+     ]
+    },
+    {
+     "id": "ecosystem-detective-worksheet",
+     "title": "Ecosystem Detective Worksheet",
+     "age": "9-11",
+     "type": "activity",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Put on your detective hat and find out who needs whom in your garden or park. You will need paper, a pencil, and a quiet place outside."
+      },
+      {
+       "t": "ol",
+       "items": [
+        "Sit quietly for five minutes and watch. What moves? What grows?",
+        "Write down every living thing you see, birds, insects, plants, and even worms.",
+        "Draw each one in a circle on your paper.",
+        "Draw a line between things that need each other, like a bee and a flower, or a bird and a tree.",
+        "Count how many lines you drew. The more lines, the stronger the web.",
+        "Ask yourself, what would happen if one of these things went away? Which other things would feel it?"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Good detectives do not just look. They ask questions, and they follow the clues until they see the whole web."
+      }
+     ]
+    },
+    {
+     "id": "fair-share-puzzle",
+     "title": "Fair Share Puzzle",
+     "age": "9-11",
+     "type": "activity",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Is fair the same as equal? Try this puzzle and find out. You will need paper, scissors, and twelve small counters, like buttons or dried beans."
+      },
+      {
+       "t": "ol",
+       "items": [
+        "Cut out three paper plates.",
+        "Put the twelve counters in a pile in the middle.",
+        "Share them equally between the three plates. How many does each plate get?",
+        "Now try this. One plate belongs to someone who is very hungry. Share the counters again, but fairly this time, not equally.",
+        "Talk about the difference. When is equal fair, and when is fair different from equal?",
+        "Write one sentence about what fair means to you, and keep it somewhere you can see it."
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Fairness is a puzzle we solve every day, at home, at school and in the world. The more we practise, the better we get at it."
+      }
+     ]
+    },
+    {
+     "id": "design-your-ideal-commune",
+     "title": "Design Your Ideal Commune",
+     "age": "12+",
+     "type": "activity",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Imagine you could build a village where everyone shares and everyone belongs. What would it look like? You will need a big sheet of paper, pencils and colours."
+      },
+      {
+       "t": "ol",
+       "items": [
+        "Draw a village with houses for everyone, big enough for families and small enough to feel friendly.",
+        "Add a shared garden, a well, a library and a playground.",
+        "Draw the people, and show what they share, bread, tools, stories, songs.",
+        "Write three rules for your village. What matters most to you?",
+        "Give your village a name, and draw a sign for it at the entrance.",
+        "Show your drawing to a friend and ask what they would add. A good village grows with new ideas."
+       ]
+      },
+      {
+       "t": "p",
+       "html": "There is no one right answer. Every ideal village looks different, because every person dreams a little differently. The best villages are the ones we dream up together."
+      }
+     ]
+    },
+    {
+     "id": "ethics-reflection-journal",
+     "title": "Ethics Reflection Journal",
+     "age": "12+",
+     "type": "activity",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "A journal is a quiet friend you can talk to every day. It helps you see how you are growing. You will need a notebook and a pencil."
+      },
+      {
+       "t": "ol",
+       "items": [
+        "Each evening, write the date at the top of a new page.",
+        "Write one kind thing you did today.",
+        "Write one thing you wish you had done better.",
+        "Write how each one made you feel.",
+        "Write one thing you will try tomorrow.",
+        "At the end of the week, read your pages again and see how you have grown. What changed?"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "You do not need to write a lot. Three or four honest lines are enough. The journal is not for showing off. It is for you, and for the person you are becoming."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ethics",
+   "title": "Ethics & Etiquettes",
+   "subtitle": "How we treat each other and the Earth with kindness and care.",
+   "color": "#FCE4EC",
+   "items": [
+    {
+     "id": "saying-thank-you-with-your-whole-heart",
+     "title": "Saying Thank You with Your Whole Heart",
+     "age": "6-8",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Thank you is a small phrase with a big heart. It means, I noticed what you did, and it mattered to me."
+      },
+      {
+       "t": "p",
+       "html": "A quick thank you is nice. A whole-hearted thank you is better. Say what you are thankful for. \"Thank you for sharing your umbrella with me when it rained.\" That tells the person you really saw their kindness."
+      },
+      {
+       "t": "p",
+       "html": "Here is an example. Your friend saves you the last biscuit. You could say \"thanks\" and run off. Or you could stop, look at them, and say, \"Thank you for saving me the last biscuit. That was kind.\" Which one would make your friend feel happier?"
+      },
+      {
+       "t": "p",
+       "html": "When we say thank you with our whole heart, we give something back. The person who helped us feels seen. And we feel glad too, because noticing good things makes our own hearts lighter."
+      },
+      {
+       "t": "try",
+       "text": "Today, say one thank you with your whole heart. Say what you are thankful for, not just the word. Watch the other person's face when you do."
+      }
+     ]
+    },
+    {
+     "id": "taking-turns-listening",
+     "title": "Taking Turns & Listening",
+     "age": "6-8",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Taking turns is not just about games. It is about giving everyone a fair go. And listening is the quiet half of taking turns."
+      },
+      {
+       "t": "p",
+       "html": "When someone is talking, your job is to hear them, not to plan what you will say next. Look at the person. Wait until they finish. Then answer what they actually said."
+      },
+      {
+       "t": "p",
+       "html": "Here is an example. In class, your friend is telling a story about her cat. You want to tell your own story about your dog. Wait. Let her finish. Then say something about her cat before you start yours. That is how a talk becomes a real talk, instead of two people taking turns to wait."
+      },
+      {
+       "t": "p",
+       "html": "Listening is a kind of gift. It costs nothing, but it tells the other person, \"What you say matters to me.\""
+      },
+      {
+       "t": "try",
+       "text": "In your next talk with a friend, count to three in your head after they finish speaking, before you answer. See how much more you hear."
+      }
+     ]
+    },
+    {
+     "id": "respecting-differences",
+     "title": "Respecting Differences",
+     "age": "9-11",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "People are different, and that is a good thing. Different food, different clothes, different words, different ways of praying, different families."
+      },
+      {
+       "t": "p",
+       "html": "When we meet something different, we have two choices. We can laugh at it, or we can be curious about it. Curiosity is kinder. Ask a question. Taste the food. Learn the word. You might find a new favourite thing."
+      },
+      {
+       "t": "p",
+       "html": "Here is an example. A new child at school eats lunch that smells different from yours. Instead of saying \"yuck\", you could say, \"What is that? Can you tell me about it?\" The new child smiles, because you asked with respect, and you learn something new."
+      },
+      {
+       "t": "p",
+       "html": "Respect does not mean you have to like everything. It means you treat people the way you would like to be treated, even when they are different from you."
+      },
+      {
+       "t": "try",
+       "text": "Ask someone about one thing that is different in their family, and listen to their answer with an open heart. Then tell them one thing that is different in yours."
+      }
+     ]
+    },
+    {
+     "id": "caring-for-shared-things",
+     "title": "Caring for Shared Things",
+     "age": "9-11",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Some things belong to everyone. The library books. The swings in the park. The pencils in the classroom. The ball at break time."
+      },
+      {
+       "t": "p",
+       "html": "When we care for shared things, they last longer and everyone can enjoy them. When we break them, or keep them for ourselves, everyone loses. A torn library book cannot be read by the next child. A broken swing cannot be swung on by anyone."
+      },
+      {
+       "t": "p",
+       "html": "Here is an example. You borrow a library book. You read it gently, keep it away from food and water, and bring it back on time. The next child gets a clean, whole book, just like you did. That is caring for shared things."
+      },
+      {
+       "t": "p",
+       "html": "Shared things are a test of character. Nobody is watching you when you use them. How you treat them shows what kind of person you are when no one is looking."
+      },
+      {
+       "t": "try",
+       "text": "This week, look after one shared thing as if it were your own favourite toy. Notice how it feels to care for something that belongs to everyone."
+      }
+     ]
+    },
+    {
+     "id": "speaking-truth-kindly",
+     "title": "Speaking Truth Kindly",
+     "age": "12+",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "We have already learned that truth and kindness are two different things, and we need both. Speaking truth kindly means saying what is true without hurting someone more than you must."
+      },
+      {
+       "t": "p",
+       "html": "It is not kind to lie to spare someone's feelings, and it is not honest to be cruel and call it truth. The trick is to find words that are both true and kind."
+      },
+      {
+       "t": "p",
+       "html": "Here is an example. Your friend shows you a drawing she worked hard on. You do not think it is her best work. You could say, \"That is rubbish.\" That is honest, but it is cruel. Or you could say, \"I can see you worked hard on the colours. What if you added more sky?\" That is honest too, and it is kind. It tells the truth, and it helps."
+      },
+      {
+       "t": "p",
+       "html": "Before you speak a hard truth, ask yourself three questions. Is it true? Is it kind? Is it needed? If the answer to all three is yes, then say it, gently."
+      },
+      {
+       "t": "try",
+       "text": "Think of something true that is hard to say. Practise saying it in a kind way, with a kind word first. How does it sound different?"
+      }
+     ]
+    },
+    {
+     "id": "standing-up-for-what-is-right",
+     "title": "Standing Up for What Is Right",
+     "age": "12+",
+     "type": "lesson",
+     "blocks": [
+      {
+       "t": "p",
+       "html": "Sometimes you will see something that is not right. Someone being teased. Someone being left out. Something being broken on purpose. It can feel scary to speak up."
+      },
+      {
+       "t": "p",
+       "html": "But standing up does not always mean shouting. It can mean saying, \"Stop, that is not fair.\" It can mean walking over to the person who is left out and sitting with them. It can mean telling a teacher or a parent. Standing up means you do not just watch."
+      },
+      {
+       "t": "p",
+       "html": "Here is an example. You see two children laughing at a younger child in the playground. You walk over and say, \"Come and play with us instead.\" The younger child smiles, and the laughing stops. You did not shout. You did not fight. You just stood up."
+      },
+      {
+       "t": "p",
+       "html": "It takes courage to stand up, and courage grows each time you use it. The first time is the hardest. After that, it gets easier, and others often stand up beside you."
+      },
+      {
+       "t": "try",
+       "text": "Think of one thing you would stand up for. Tell a friend or a grown up about it, so you are ready when the moment comes."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
